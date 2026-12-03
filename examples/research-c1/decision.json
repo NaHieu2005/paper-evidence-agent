@@ -1,0 +1,115 @@
+{
+  "cohort": "C1",
+  "model": "Qwen3-1.7B-Q4_K_M",
+  "proposal_engine": "Qwen3-1.7B-Q4_K_M via the configured endpoint",
+  "model_calls": 1,
+  "upstream_commit": "63d8ecfe00d59c6ff6fab124aa24017d84d530fd",
+  "policy": {
+    "minimum_gap": "0.005",
+    "minimum_stability": "0.8"
+  },
+  "provisional_candidate": {
+    "candidate_id": "M01",
+    "model": "Qwen/Qwen3-Embedding-8B",
+    "revision": "4e423935c619ae4df87b646a3ce949610c66241c",
+    "mean": "0.7159261538461538461538461538",
+    "gap_from_leader": "0E-28"
+  },
+  "eligibility": {
+    "model_revisions": 34,
+    "score_rows": 442,
+    "tasks": 13
+  },
+  "evaluation": {
+    "runner_up": {
+      "candidate_id": "M02",
+      "model": "nvidia/NV-Embed-v2",
+      "revision": "7604d305b621f14095a1aa23d351674c2859553a",
+      "mean": "0.7146184615384615384615384615",
+      "gap_from_leader": "0.0013076923076923076923076923"
+    },
+    "mean_gap": "0.0013076923076923076923076923",
+    "stability_fraction": "0.6153846153846153846153846154",
+    "leave_one_out_leaders": {
+      "NanoArguAnaRetrieval": [
+        "Qwen/Qwen3-Embedding-8B",
+        "4e423935c619ae4df87b646a3ce949610c66241c"
+      ],
+      "NanoClimateFeverRetrieval": [
+        "nvidia/NV-Embed-v2",
+        "7604d305b621f14095a1aa23d351674c2859553a"
+      ],
+      "NanoDBPediaRetrieval": [
+        "Qwen/Qwen3-Embedding-8B",
+        "4e423935c619ae4df87b646a3ce949610c66241c"
+      ],
+      "NanoFEVERRetrieval": [
+        "Qwen/Qwen3-Embedding-8B",
+        "4e423935c619ae4df87b646a3ce949610c66241c"
+      ],
+      "NanoFiQA2018Retrieval": [
+        "Qwen/Qwen3-Embedding-8B",
+        "4e423935c619ae4df87b646a3ce949610c66241c"
+      ],
+      "NanoHotpotQARetrieval": [
+        "Alibaba-NLP/gte-Qwen2-7B-instruct",
+        "e26182b2122f4435e8b3ebecbf363990f409b45b"
+      ],
+      "NanoMSMARCORetrieval": [
+        "Qwen/Qwen3-Embedding-8B",
+        "4e423935c619ae4df87b646a3ce949610c66241c"
+      ],
+      "NanoNFCorpusRetrieval": [
+        "Qwen/Qwen3-Embedding-8B",
+        "4e423935c619ae4df87b646a3ce949610c66241c"
+      ],
+      "NanoNQRetrieval": [
+        "Qwen/Qwen3-Embedding-8B",
+        "4e423935c619ae4df87b646a3ce949610c66241c"
+      ],
+      "NanoQuoraRetrieval": [
+        "nvidia/NV-Embed-v2",
+        "7604d305b621f14095a1aa23d351674c2859553a"
+      ],
+      "NanoSCIDOCSRetrieval": [
+        "nvidia/NV-Embed-v2",
+        "7604d305b621f14095a1aa23d351674c2859553a"
+      ],
+      "NanoSciFactRetrieval": [
+        "Qwen/Qwen3-Embedding-8B",
+        "4e423935c619ae4df87b646a3ce949610c66241c"
+      ],
+      "NanoTouche2020Retrieval": [
+        "nvidia/NV-Embed-v2",
+        "7604d305b621f14095a1aa23d351674c2859553a"
+      ]
+    },
+    "head_to_head": {
+      "loss": 7,
+      "win": 6
+    },
+    "leader_id": "M01",
+    "shortlist_ids": [
+      "M01",
+      "M02",
+      "M03"
+    ],
+    "gap_check_passed": false,
+    "stability_check_passed": false
+  },
+  "verified_proposal": {
+    "decision": "shortlist",
+    "candidate_ids": [
+      "M01",
+      "M02",
+      "M03"
+    ],
+    "experiment": "paired_comparison"
+  },
+  "verification": {
+    "status": "verified",
+    "reason_codes": [],
+    "missing_candidate_ids": [],
+    "unexpected_candidate_ids": []
+  }
+}

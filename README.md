@@ -1,6 +1,6 @@
 # Paper Evidence Agent
 
-Paper Evidence Agent turns a question about a local paper collection into a report whose empirical findings link back to quoted sections. It compares one-pass RAG with a four-role workflow that can request missing experimental details, search again, and revise the report. Its first demo uses synthetic homomorphic encryption and federated learning (HE-FL) measurements.
+Paper Evidence Agent turns research questions into tested recommendations with traceable evidence. Its main demo proposes embedding models for a follow-up experiment after auditing published NanoBEIR scores for 52 model revisions and 13 tasks. For local papers, a four-role workflow can request missing experimental details, search again, and revise cited findings.
 
 ## Quick start
 
@@ -11,7 +11,7 @@ PowerShell
 ```powershell
 python -m venv .venv
 .\.venv\Scripts\python.exe -m pip install -r requirements.lock.txt
-.\.venv\Scripts\python.exe -m paper_evidence demo --max-reads 3 --output runs/demo
+.\.venv\Scripts\python.exe -m paper_evidence research --output runs/nanobeir-research
 .\.venv\Scripts\python.exe -m pytest -q --basetemp runs/pytest
 ```
 
@@ -21,13 +21,55 @@ Bash
 python -m venv .venv
 source .venv/bin/activate
 python -m pip install -r requirements.lock.txt
-python -m paper_evidence demo --max-reads 3 --output runs/demo
+python -m paper_evidence research --output runs/nanobeir-research
 python -m pytest -q --basetemp runs/pytest
 ```
 
-Use the active environment's `python` for the commands below. On PowerShell you can run `./.venv/Scripts/Activate.ps1` or use `.\.venv\Scripts\python.exe` directly. Each CLI command publishes to a fresh output directory. The offline demo needs only the installed dependencies and local fixture.
+Use the active environment's `python` for the commands below. On PowerShell you can run `./.venv/Scripts/Activate.ps1` or use `.\.venv\Scripts\python.exe` directly. Each CLI command publishes to a fresh output directory. Both demos run offline from the bundled data.
 
-## Workflow
+## Propose, evaluate and verify
+
+The research demo asks whether the macro-average leader in a matched NanoBEIR cohort warrants prioritizing one model for a follow-up experiment. It nominates the macro leader, then checks the gap to the runner-up and how often the leader stays first when one task is removed. The demo fixes its decision criteria before reading the scores, using a gap greater than **0.005 nDCG@10** and leadership in at least **80%** of the sensitivity checks. These thresholds are a screening policy for this study.
+
+- **C1** — Qwen3-Embedding-8B leads by **0.00131** and stays first in **8/13** sensitivity checks. The verified proposal shortlists it, NV-Embed-v2 and gte-Qwen2-7B-instruct for a paired comparison on held-out queries. [Generated proposal](examples/research-c1/proposal.md) · [Decision trace](examples/research-c1/trace.json)
+- **C2** — inf-retriever-v1 leads by **0.01752** and stays first in **13/13** sensitivity checks. The verified proposal prioritizes it for held-out validation with the runner-up as comparator. [Generated proposal](examples/research-c2/proposal.md) · [Decision trace](examples/research-c2/trace.json)
+
+Python independently checks the scores, rankings and sensitivity calculations. Offline mode proposes the experiment using the fixed policy. With `--provider llm`, the configured model uses the verified checks and eligible candidate IDs to propose an experiment. The verifier can reject a proposal and request one revision. A rejected proposal stays unpublished. Both example proposals were accepted in actual local Qwen3-1.7B runs. The held-out experiments are future work.
+
+```bash
+python -m paper_evidence research --cohort C2 --output runs/nanobeir-research-c2
+python -m paper_evidence research --provider llm --output runs/nanobeir-research-llm
+```
+
+## Real-data demo on NanoBEIR
+
+Run `python -m paper_evidence study --output runs/nanobeir-demo` for the full benchmark ranking and paired evaluation.
+
+The study asks which retrieval models lead on macro nDCG@10 and how the ranking changes across tasks. It loads all **676 published score records** for the **13 NanoBEIR tasks** from the pinned MTEB results commit. Each record links to its source file and carries the model revision, dataset revision, evaluator version and source SHA-256. All scores use the upstream `train` split and `default` subset. The results repository releases the data under CC0. [Source snapshot](https://github.com/embeddings-benchmark/results/tree/63d8ecfe00d59c6ff6fab124aa24017d84d530fd) · [Source license](https://github.com/embeddings-benchmark/results/blob/63d8ecfe00d59c6ff6fab124aa24017d84d530fd/LICENSE)
+
+The verifier partitions complete model runs by their exact dataset-revision vector. The snapshot yields cohorts of **34** and **18** models with two separate rankings. Each dataset has equal weight. The report also calculates task-level winners, head-to-head wins, leave-one-task-out rankings, and a sensitivity analysis restricted to the largest same-evaluator-version subset in each cohort. These are comparisons of published scores on a compact benchmark. They do not estimate full-BEIR performance or inference latency.
+
+The study uses BM25 and the same local search and read tools as the paper workflow. Python validates the evidence matrix and computes the rankings. With a shared cap of 13 reads, the first batch returns the protocol page and 12 score sections. The verifier identifies the missing Touché 2020 section. The agent uses its remaining read to retrieve that section and verifies all 676 rows. The one-pass baseline and the ablation with feedback disabled each verify 624 of 676 rows and withhold the full-scope ranking.
+
+Across **12 frozen questions**, the full agent answers **12/12** correctly and the other two modes answer **11/12**. All modes abstain on the two unsupported requests, which ask for p95 latency and the test split. This evaluation measures retrieval coverage and verified arithmetic using deterministic policies. It makes zero LLM calls.
+
+- [Generated study report](examples/nanobeir/report.md) · [Evidence CSV](examples/nanobeir/evidence.csv) · [Full analysis](examples/nanobeir/analysis.json)
+- [Feedback trace](examples/nanobeir/trace.json) · [Evaluation, including per-question results](examples/nanobeir/evaluation.md)
+
+To check sensitivity to the read cap, run `python -m paper_evidence study --read-budget 14 --output runs/nanobeir-wide`. The wider first batch gives RAG all 13 score sections as well as the protocol page. All three modes reach 12/12 on this run.
+
+To rebuild the bundled snapshot from the pinned upstream commit, use a sparse checkout. The importer verifies each source file against the Git tree before creating the snapshot.
+
+```bash
+git clone --depth 1 --filter=blob:none --no-checkout https://github.com/embeddings-benchmark/results.git runs/mteb-source
+git -C runs/mteb-source fetch --depth 1 --filter=blob:none origin 63d8ecfe00d59c6ff6fab124aa24017d84d530fd
+git -C runs/mteb-source sparse-checkout set --no-cone '/results/*/*/Nano*Retrieval.json'
+git -C runs/mteb-source checkout 63d8ecfe00d59c6ff6fab124aa24017d84d530fd
+python -m paper_evidence import-mteb --checkout runs/mteb-source --output runs/nanobeir-snapshot
+python -m paper_evidence study --snapshot runs/nanobeir-snapshot/snapshot.json --output runs/nanobeir-rebuilt
+```
+
+## Paper workflow
 
 ```mermaid
 flowchart LR
@@ -49,7 +91,7 @@ An agent run allows up to eight searches, twelve section reads, twenty-four evid
 
 Each run produces `report.md` for findings and comparison limits, `evidence.json` for structured records and field-level citations, and `trace.json` for actions, budgets and usage. The report uses separate measurement groups when metric, unit, scope, direction, baseline or conditions differ.
 
-## Three-minute demo
+## Synthetic HE-FL workflow demo
 
 **0:00–0:45.** Run the fixture and show the first two results sections in the trace. FastSum reports full-round latency. Packed Updates reports a 40% reduction in encrypted upload size per client per round. Both measurements are synthetic.
 
@@ -143,6 +185,8 @@ python -m paper_evidence benchmark --provider llm --index runs/paper-index/corpu
 ```
 
 ## Scope and references
+
+The DictPFL research pilot tests shared-mask packing and shorter CKKS modulus chains with real TenSEAL encryption on a synthetic federated workload. It also records a proposed collective-decryption study. [Experiment and reproduction instructions](experiments/dictpfl/README.md)
 
 BM25 uses literal lexical matches, and this MVP preserves complete sections. Split unusually long text into Markdown sections before passing them to a context-limited model. Literal quotations and fixed measurement fields are conservative, especially when a paper expresses the same experiment differently across sections. PDF ingestion, scanned-PDF OCR and online academic search are outside the current implementation.
 

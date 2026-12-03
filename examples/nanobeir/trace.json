@@ -1,0 +1,334 @@
+{
+  "upstream_commit": "63d8ecfe00d59c6ff6fab124aa24017d84d530fd",
+  "metric": "ndcg_at_10",
+  "split": "train",
+  "subset": "default",
+  "tasks": [
+    "NanoArguAnaRetrieval",
+    "NanoClimateFeverRetrieval",
+    "NanoDBPediaRetrieval",
+    "NanoFEVERRetrieval",
+    "NanoFiQA2018Retrieval",
+    "NanoHotpotQARetrieval",
+    "NanoMSMARCORetrieval",
+    "NanoNFCorpusRetrieval",
+    "NanoNQRetrieval",
+    "NanoQuoraRetrieval",
+    "NanoSCIDOCSRetrieval",
+    "NanoSciFactRetrieval",
+    "NanoTouche2020Retrieval"
+  ],
+  "observations": 676,
+  "read_budget_per_case": 13,
+  "resources": {
+    "search_sections": 2,
+    "read_section": 13,
+    "record_evidence": 0,
+    "model_calls": 0,
+    "review_rounds": 1,
+    "elapsed_ms": 27.481,
+    "usage": {
+      "prompt_tokens": null,
+      "prompt_tokens_calls": 0,
+      "completion_tokens": null,
+      "completion_tokens_calls": 0,
+      "total_tokens": null,
+      "total_tokens_calls": 0
+    },
+    "source_bytes_read": 203794,
+    "verified_score_rows": 676
+  },
+  "stop_reason": "complete",
+  "events": [
+    {
+      "sequence": 1,
+      "role": "planner",
+      "action": "set_scope",
+      "round": 0,
+      "status": "ok",
+      "source_ids": [
+        "score.NanoArguAnaRetrieval",
+        "score.NanoClimateFeverRetrieval",
+        "score.NanoDBPediaRetrieval",
+        "score.NanoFEVERRetrieval",
+        "score.NanoFiQA2018Retrieval",
+        "score.NanoHotpotQARetrieval",
+        "score.NanoMSMARCORetrieval",
+        "score.NanoNFCorpusRetrieval",
+        "score.NanoNQRetrieval",
+        "score.NanoQuoraRetrieval",
+        "score.NanoSCIDOCSRetrieval",
+        "score.NanoSciFactRetrieval",
+        "score.NanoTouche2020Retrieval"
+      ],
+      "evidence_ids": [],
+      "missing_fields": []
+    },
+    {
+      "sequence": 2,
+      "role": "researcher",
+      "action": "search_sections",
+      "round": 0,
+      "status": "ok",
+      "query": "Which retrieval models lead across all 13 NanoBEIR tasks on nDCG@10, and where does the lead change?",
+      "source_ids": [
+        "protocol.nanobeir",
+        "score.NanoArguAnaRetrieval",
+        "score.NanoDBPediaRetrieval",
+        "score.NanoFEVERRetrieval",
+        "score.NanoNFCorpusRetrieval",
+        "score.NanoNQRetrieval",
+        "score.NanoQuoraRetrieval",
+        "score.NanoSCIDOCSRetrieval",
+        "score.NanoSciFactRetrieval",
+        "score.NanoClimateFeverRetrieval",
+        "score.NanoFiQA2018Retrieval",
+        "score.NanoHotpotQARetrieval",
+        "score.NanoMSMARCORetrieval"
+      ],
+      "evidence_ids": [],
+      "missing_fields": []
+    },
+    {
+      "sequence": 3,
+      "role": "researcher",
+      "action": "read_section",
+      "round": 0,
+      "status": "ok",
+      "source_ids": [
+        "score.NanoArguAnaRetrieval"
+      ],
+      "evidence_ids": [],
+      "missing_fields": []
+    },
+    {
+      "sequence": 4,
+      "role": "researcher",
+      "action": "read_section",
+      "round": 0,
+      "status": "ok",
+      "source_ids": [
+        "score.NanoDBPediaRetrieval"
+      ],
+      "evidence_ids": [],
+      "missing_fields": []
+    },
+    {
+      "sequence": 5,
+      "role": "researcher",
+      "action": "read_section",
+      "round": 0,
+      "status": "ok",
+      "source_ids": [
+        "score.NanoFEVERRetrieval"
+      ],
+      "evidence_ids": [],
+      "missing_fields": []
+    },
+    {
+      "sequence": 6,
+      "role": "researcher",
+      "action": "read_section",
+      "round": 0,
+      "status": "ok",
+      "source_ids": [
+        "score.NanoNFCorpusRetrieval"
+      ],
+      "evidence_ids": [],
+      "missing_fields": []
+    },
+    {
+      "sequence": 7,
+      "role": "researcher",
+      "action": "read_section",
+      "round": 0,
+      "status": "ok",
+      "source_ids": [
+        "score.NanoNQRetrieval"
+      ],
+      "evidence_ids": [],
+      "missing_fields": []
+    },
+    {
+      "sequence": 8,
+      "role": "researcher",
+      "action": "read_section",
+      "round": 0,
+      "status": "ok",
+      "source_ids": [
+        "score.NanoQuoraRetrieval"
+      ],
+      "evidence_ids": [],
+      "missing_fields": []
+    },
+    {
+      "sequence": 9,
+      "role": "researcher",
+      "action": "read_section",
+      "round": 0,
+      "status": "ok",
+      "source_ids": [
+        "score.NanoSCIDOCSRetrieval"
+      ],
+      "evidence_ids": [],
+      "missing_fields": []
+    },
+    {
+      "sequence": 10,
+      "role": "researcher",
+      "action": "read_section",
+      "round": 0,
+      "status": "ok",
+      "source_ids": [
+        "score.NanoSciFactRetrieval"
+      ],
+      "evidence_ids": [],
+      "missing_fields": []
+    },
+    {
+      "sequence": 11,
+      "role": "researcher",
+      "action": "read_section",
+      "round": 0,
+      "status": "ok",
+      "source_ids": [
+        "score.NanoClimateFeverRetrieval"
+      ],
+      "evidence_ids": [],
+      "missing_fields": []
+    },
+    {
+      "sequence": 12,
+      "role": "researcher",
+      "action": "read_section",
+      "round": 0,
+      "status": "ok",
+      "source_ids": [
+        "score.NanoFiQA2018Retrieval"
+      ],
+      "evidence_ids": [],
+      "missing_fields": []
+    },
+    {
+      "sequence": 13,
+      "role": "researcher",
+      "action": "read_section",
+      "round": 0,
+      "status": "ok",
+      "source_ids": [
+        "score.NanoHotpotQARetrieval"
+      ],
+      "evidence_ids": [],
+      "missing_fields": []
+    },
+    {
+      "sequence": 14,
+      "role": "researcher",
+      "action": "read_section",
+      "round": 0,
+      "status": "ok",
+      "source_ids": [
+        "score.NanoMSMARCORetrieval"
+      ],
+      "evidence_ids": [],
+      "missing_fields": []
+    },
+    {
+      "sequence": 15,
+      "role": "verifier",
+      "action": "verify_dataset_coverage",
+      "round": 0,
+      "status": "ok",
+      "reason_code": "incomplete",
+      "source_ids": [
+        "score.NanoTouche2020Retrieval"
+      ],
+      "evidence_ids": [],
+      "missing_fields": []
+    },
+    {
+      "sequence": 16,
+      "role": "workflow",
+      "action": "route_to_researcher",
+      "round": 1,
+      "status": "ok",
+      "reason_code": "missing_datasets",
+      "source_ids": [
+        "score.NanoTouche2020Retrieval"
+      ],
+      "evidence_ids": [],
+      "missing_fields": []
+    },
+    {
+      "sequence": 17,
+      "role": "researcher",
+      "action": "search_sections",
+      "round": 1,
+      "status": "ok",
+      "query": "NanoTouche2020Retrieval Touche Touché 2020 arguments",
+      "source_ids": [
+        "score.NanoTouche2020Retrieval"
+      ],
+      "evidence_ids": [],
+      "missing_fields": []
+    },
+    {
+      "sequence": 18,
+      "role": "researcher",
+      "action": "read_section",
+      "round": 1,
+      "status": "ok",
+      "source_ids": [
+        "score.NanoTouche2020Retrieval"
+      ],
+      "evidence_ids": [],
+      "missing_fields": []
+    },
+    {
+      "sequence": 19,
+      "role": "verifier",
+      "action": "verify_dataset_coverage",
+      "round": 1,
+      "status": "ok",
+      "reason_code": "complete",
+      "source_ids": [],
+      "evidence_ids": [],
+      "missing_fields": []
+    },
+    {
+      "sequence": 20,
+      "role": "writer",
+      "action": "calculate_rankings",
+      "round": 1,
+      "status": "ok",
+      "source_ids": [
+        "score.NanoArguAnaRetrieval",
+        "score.NanoClimateFeverRetrieval",
+        "score.NanoDBPediaRetrieval",
+        "score.NanoFEVERRetrieval",
+        "score.NanoFiQA2018Retrieval",
+        "score.NanoHotpotQARetrieval",
+        "score.NanoMSMARCORetrieval",
+        "score.NanoNFCorpusRetrieval",
+        "score.NanoNQRetrieval",
+        "score.NanoQuoraRetrieval",
+        "score.NanoSCIDOCSRetrieval",
+        "score.NanoSciFactRetrieval",
+        "score.NanoTouche2020Retrieval"
+      ],
+      "evidence_ids": [],
+      "missing_fields": []
+    },
+    {
+      "sequence": 21,
+      "role": "workflow",
+      "action": "stop",
+      "round": 1,
+      "status": "ok",
+      "reason_code": "complete",
+      "source_ids": [],
+      "evidence_ids": [],
+      "missing_fields": []
+    }
+  ]
+}

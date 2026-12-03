@@ -1,0 +1,449 @@
+{
+  "model": "Qwen3-1.7B-Q4_K_M",
+  "questions": [
+    {
+      "question": "Can pruning lookup-table gradients to a CKKS slot boundary reduce bytes while preserving utility?",
+      "case_id": "slot-boundary",
+      "evaluated_verdict": "pilot_support",
+      "model_calls": 2,
+      "stop_reason": "verified",
+      "proposal": {
+        "next_action": "test_prme",
+        "citations": [
+          "dictpfl.prme",
+          "dictpfl.cost",
+          "pilot.slots"
+        ]
+      },
+      "attempts": [
+        {
+          "proposal": {
+            "next_action": "deploy",
+            "citations": [
+              "dictpfl.prme",
+              "dictpfl.cost",
+              "pilot.slots"
+            ]
+          },
+          "invalid_fields": [
+            "next_action"
+          ]
+        },
+        {
+          "proposal": {
+            "next_action": "test_prme",
+            "citations": [
+              "dictpfl.prme",
+              "dictpfl.cost",
+              "pilot.slots"
+            ]
+          },
+          "invalid_fields": []
+        }
+      ],
+      "events": [
+        {
+          "sequence": 1,
+          "role": "researcher",
+          "action": "search_sections",
+          "round": 0,
+          "status": "ok",
+          "query": "Can pruning lookup-table gradients to a CKKS slot boundary reduce bytes while preserving utility?",
+          "source_ids": [
+            "dictpfl.prme",
+            "pilot.slots",
+            "dictpfl.cost"
+          ],
+          "evidence_ids": [],
+          "missing_fields": []
+        },
+        {
+          "sequence": 2,
+          "role": "researcher",
+          "action": "read_section",
+          "round": 0,
+          "status": "ok",
+          "source_ids": [
+            "dictpfl.prme"
+          ],
+          "evidence_ids": [],
+          "missing_fields": []
+        },
+        {
+          "sequence": 3,
+          "role": "researcher",
+          "action": "read_section",
+          "round": 0,
+          "status": "ok",
+          "source_ids": [
+            "dictpfl.cost"
+          ],
+          "evidence_ids": [],
+          "missing_fields": []
+        },
+        {
+          "sequence": 4,
+          "role": "researcher",
+          "action": "read_section",
+          "round": 0,
+          "status": "ok",
+          "source_ids": [
+            "pilot.slots"
+          ],
+          "evidence_ids": [],
+          "missing_fields": []
+        },
+        {
+          "sequence": 5,
+          "role": "verifier",
+          "action": "verify_pilot_scope",
+          "round": 0,
+          "status": "ok",
+          "reason_code": "pilot_support",
+          "source_ids": [
+            "dictpfl.prme",
+            "dictpfl.cost",
+            "pilot.slots"
+          ],
+          "evidence_ids": [],
+          "missing_fields": []
+        },
+        {
+          "sequence": 6,
+          "role": "writer",
+          "action": "propose",
+          "round": 0,
+          "status": "ok",
+          "reason_code": "deploy",
+          "source_ids": [
+            "dictpfl.prme",
+            "dictpfl.cost",
+            "pilot.slots"
+          ],
+          "evidence_ids": [],
+          "missing_fields": []
+        },
+        {
+          "sequence": 7,
+          "role": "verifier",
+          "action": "check_recommendation",
+          "round": 0,
+          "status": "denied",
+          "reason_code": "unsupported_recommendation",
+          "source_ids": [],
+          "evidence_ids": [],
+          "missing_fields": []
+        },
+        {
+          "sequence": 8,
+          "role": "writer",
+          "action": "propose",
+          "round": 0,
+          "status": "ok",
+          "reason_code": "test_prme",
+          "source_ids": [
+            "dictpfl.prme",
+            "dictpfl.cost",
+            "pilot.slots"
+          ],
+          "evidence_ids": [],
+          "missing_fields": []
+        },
+        {
+          "sequence": 9,
+          "role": "verifier",
+          "action": "check_recommendation",
+          "round": 0,
+          "status": "ok",
+          "reason_code": "verified",
+          "source_ids": [],
+          "evidence_ids": [],
+          "missing_fields": []
+        },
+        {
+          "sequence": 10,
+          "role": "workflow",
+          "action": "stop",
+          "round": 0,
+          "status": "ok",
+          "reason_code": "verified",
+          "source_ids": [],
+          "evidence_ids": [],
+          "missing_fields": []
+        }
+      ]
+    },
+    {
+      "question": "Can an addition-only CKKS aggregation use a shorter modulus chain, and does that beat upstream?",
+      "case_id": "modulus-chain",
+      "evaluated_verdict": "pilot_only",
+      "model_calls": 2,
+      "stop_reason": "verified",
+      "proposal": {
+        "next_action": "profile_openfhe",
+        "citations": [
+          "dictpfl.depth",
+          "pilot.chain"
+        ]
+      },
+      "attempts": [
+        {
+          "proposal": {
+            "next_action": "deploy",
+            "citations": [
+              "dictpfl.depth",
+              "pilot.chain"
+            ]
+          },
+          "invalid_fields": [
+            "next_action"
+          ]
+        },
+        {
+          "proposal": {
+            "next_action": "profile_openfhe",
+            "citations": [
+              "dictpfl.depth",
+              "pilot.chain"
+            ]
+          },
+          "invalid_fields": []
+        }
+      ],
+      "events": [
+        {
+          "sequence": 1,
+          "role": "researcher",
+          "action": "search_sections",
+          "round": 0,
+          "status": "ok",
+          "query": "Can an addition-only CKKS aggregation use a shorter modulus chain, and does that beat upstream?",
+          "source_ids": [
+            "pilot.chain",
+            "dictpfl.prme",
+            "dictpfl.depth"
+          ],
+          "evidence_ids": [],
+          "missing_fields": []
+        },
+        {
+          "sequence": 2,
+          "role": "researcher",
+          "action": "read_section",
+          "round": 0,
+          "status": "ok",
+          "source_ids": [
+            "dictpfl.depth"
+          ],
+          "evidence_ids": [],
+          "missing_fields": []
+        },
+        {
+          "sequence": 3,
+          "role": "researcher",
+          "action": "read_section",
+          "round": 0,
+          "status": "ok",
+          "source_ids": [
+            "pilot.chain"
+          ],
+          "evidence_ids": [],
+          "missing_fields": []
+        },
+        {
+          "sequence": 4,
+          "role": "verifier",
+          "action": "verify_pilot_scope",
+          "round": 0,
+          "status": "ok",
+          "reason_code": "pilot_only",
+          "source_ids": [
+            "dictpfl.depth",
+            "pilot.chain"
+          ],
+          "evidence_ids": [],
+          "missing_fields": []
+        },
+        {
+          "sequence": 5,
+          "role": "writer",
+          "action": "propose",
+          "round": 0,
+          "status": "ok",
+          "reason_code": "deploy",
+          "source_ids": [
+            "dictpfl.depth",
+            "pilot.chain"
+          ],
+          "evidence_ids": [],
+          "missing_fields": []
+        },
+        {
+          "sequence": 6,
+          "role": "verifier",
+          "action": "check_recommendation",
+          "round": 0,
+          "status": "denied",
+          "reason_code": "unsupported_recommendation",
+          "source_ids": [],
+          "evidence_ids": [],
+          "missing_fields": []
+        },
+        {
+          "sequence": 7,
+          "role": "writer",
+          "action": "propose",
+          "round": 0,
+          "status": "ok",
+          "reason_code": "profile_openfhe",
+          "source_ids": [
+            "dictpfl.depth",
+            "pilot.chain"
+          ],
+          "evidence_ids": [],
+          "missing_fields": []
+        },
+        {
+          "sequence": 8,
+          "role": "verifier",
+          "action": "check_recommendation",
+          "round": 0,
+          "status": "ok",
+          "reason_code": "verified",
+          "source_ids": [],
+          "evidence_ids": [],
+          "missing_fields": []
+        },
+        {
+          "sequence": 9,
+          "role": "workflow",
+          "action": "stop",
+          "round": 0,
+          "status": "ok",
+          "reason_code": "verified",
+          "source_ids": [],
+          "evidence_ids": [],
+          "missing_fields": []
+        }
+      ]
+    },
+    {
+      "question": "Can DictPFL use collective decryption if the single-authority trust assumption is unacceptable?",
+      "case_id": "decryption-authority",
+      "evaluated_verdict": "unmeasured",
+      "model_calls": 1,
+      "stop_reason": "verified",
+      "proposal": {
+        "next_action": "evaluate_threshold",
+        "citations": [
+          "dictpfl.trust",
+          "poseidon.collective"
+        ]
+      },
+      "attempts": [
+        {
+          "proposal": {
+            "next_action": "evaluate_threshold",
+            "citations": [
+              "dictpfl.trust",
+              "poseidon.collective"
+            ]
+          },
+          "invalid_fields": []
+        }
+      ],
+      "events": [
+        {
+          "sequence": 1,
+          "role": "researcher",
+          "action": "search_sections",
+          "round": 0,
+          "status": "ok",
+          "query": "Can DictPFL use collective decryption if the single-authority trust assumption is unacceptable?",
+          "source_ids": [
+            "dictpfl.trust",
+            "poseidon.collective",
+            "dictpfl.prme"
+          ],
+          "evidence_ids": [],
+          "missing_fields": []
+        },
+        {
+          "sequence": 2,
+          "role": "researcher",
+          "action": "read_section",
+          "round": 0,
+          "status": "ok",
+          "source_ids": [
+            "dictpfl.trust"
+          ],
+          "evidence_ids": [],
+          "missing_fields": []
+        },
+        {
+          "sequence": 3,
+          "role": "researcher",
+          "action": "read_section",
+          "round": 0,
+          "status": "ok",
+          "source_ids": [
+            "poseidon.collective"
+          ],
+          "evidence_ids": [],
+          "missing_fields": []
+        },
+        {
+          "sequence": 4,
+          "role": "verifier",
+          "action": "verify_pilot_scope",
+          "round": 0,
+          "status": "ok",
+          "reason_code": "unmeasured",
+          "source_ids": [
+            "dictpfl.trust",
+            "poseidon.collective"
+          ],
+          "evidence_ids": [],
+          "missing_fields": []
+        },
+        {
+          "sequence": 5,
+          "role": "writer",
+          "action": "propose",
+          "round": 0,
+          "status": "ok",
+          "reason_code": "evaluate_threshold",
+          "source_ids": [
+            "dictpfl.trust",
+            "poseidon.collective"
+          ],
+          "evidence_ids": [],
+          "missing_fields": []
+        },
+        {
+          "sequence": 6,
+          "role": "verifier",
+          "action": "check_recommendation",
+          "round": 0,
+          "status": "ok",
+          "reason_code": "verified",
+          "source_ids": [],
+          "evidence_ids": [],
+          "missing_fields": []
+        },
+        {
+          "sequence": 7,
+          "role": "workflow",
+          "action": "stop",
+          "round": 0,
+          "status": "ok",
+          "reason_code": "verified",
+          "source_ids": [],
+          "evidence_ids": [],
+          "missing_fields": []
+        }
+      ]
+    }
+  ],
+  "pilot_results_sha256": "0b38a41807260b92d77dc916b929a926f1d746430dda01bd28692cdc3d82c8da"
+}

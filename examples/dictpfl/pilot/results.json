@@ -1,0 +1,306 @@
+{
+  "environment": {
+    "python": "3.13.3",
+    "numpy": "2.2.6",
+    "tenseal": "0.3.18",
+    "platform": "Windows"
+  },
+  "setup": {
+    "clients": 3,
+    "rounds_per_trial": 24,
+    "seeds": [
+      101,
+      202,
+      303
+    ],
+    "ring_degree": 8192,
+    "slots": 4096,
+    "lookup_coordinates": 14080,
+    "max_average_error": 1e-06,
+    "mse_limit_percent": 5.0
+  },
+  "settings": [
+    {
+      "name": "baseline",
+      "retained": 4224,
+      "chain": [
+        60,
+        40,
+        40,
+        60
+      ]
+    },
+    {
+      "name": "same_bucket_control",
+      "retained": 4160,
+      "chain": [
+        60,
+        40,
+        40,
+        60
+      ]
+    },
+    {
+      "name": "slot_aligned",
+      "retained": 4096,
+      "chain": [
+        60,
+        40,
+        40,
+        60
+      ]
+    },
+    {
+      "name": "short_chain",
+      "retained": 4224,
+      "chain": [
+        60,
+        40,
+        60
+      ]
+    },
+    {
+      "name": "both",
+      "retained": 4096,
+      "chain": [
+        60,
+        40,
+        60
+      ]
+    }
+  ],
+  "summary": {
+    "baseline": {
+      "ciphertexts_per_client": 2,
+      "median_uplink_bytes": 1988363,
+      "median_uplink_reduction_percent": 0.0,
+      "median_ckks_round_ms": 43.99949999060482,
+      "median_relative_mse_increase_percent": 0.0,
+      "worst_relative_mse_increase_percent": 0.0,
+      "max_average_error": 6.215719564051092e-09,
+      "passes_mse_screen": true
+    },
+    "same_bucket_control": {
+      "ciphertexts_per_client": 2,
+      "median_uplink_bytes": 1988398,
+      "median_uplink_reduction_percent": -0.003269070120537343,
+      "median_ckks_round_ms": 45.88810005225241,
+      "median_relative_mse_increase_percent": 1.9624930836120047,
+      "worst_relative_mse_increase_percent": 1.966249476636306,
+      "max_average_error": 6.047189343022508e-09,
+      "passes_mse_screen": true
+    },
+    "slot_aligned": {
+      "ciphertexts_per_client": 1,
+      "median_uplink_bytes": 994113,
+      "median_uplink_reduction_percent": 50.0034450449943,
+      "median_ckks_round_ms": 22.690000012516975,
+      "median_relative_mse_increase_percent": 3.8159796218551145,
+      "worst_relative_mse_increase_percent": 3.9682465894793184,
+      "max_average_error": 6.490502896152727e-09,
+      "passes_mse_screen": true
+    },
+    "short_chain": {
+      "ciphertexts_per_client": 2,
+      "median_uplink_bytes": 1410527,
+      "median_uplink_reduction_percent": 29.061624931603845,
+      "median_ckks_round_ms": 29.080749955028296,
+      "median_relative_mse_increase_percent": -1.915578806688245e-10,
+      "worst_relative_mse_increase_percent": 6.429079490999356e-10,
+      "max_average_error": 8.613616511027322e-09,
+      "passes_mse_screen": true
+    },
+    "both": {
+      "ciphertexts_per_client": 1,
+      "median_uplink_bytes": 705259,
+      "median_uplink_reduction_percent": 64.5301365515736,
+      "median_ckks_round_ms": 15.01824997831136,
+      "median_relative_mse_increase_percent": 3.8159796210963215,
+      "worst_relative_mse_increase_percent": 3.968246589037938,
+      "max_average_error": 6.659788810703393e-09,
+      "passes_mse_screen": true
+    }
+  },
+  "trials": [
+    {
+      "seed": 101,
+      "configuration": "baseline",
+      "retained_coordinates": 4224,
+      "ciphertexts_per_client": 2,
+      "median_uplink_bytes": 1988333,
+      "median_ckks_round_ms": 45.33300001639873,
+      "max_average_error": 6.215719564051092e-09,
+      "held_out_mse": 0.25767441399038316,
+      "relative_mse_increase_percent": 0.0,
+      "uplink_reduction_percent": 0.0
+    },
+    {
+      "seed": 101,
+      "configuration": "same_bucket_control",
+      "retained_coordinates": 4160,
+      "ciphertexts_per_client": 2,
+      "median_uplink_bytes": 1988398,
+      "median_ckks_round_ms": 46.722550003323704,
+      "max_average_error": 6.047189343022508e-09,
+      "held_out_mse": 0.2627312565431822,
+      "relative_mse_increase_percent": 1.9624930836120047,
+      "uplink_reduction_percent": -0.003269070120537343
+    },
+    {
+      "seed": 101,
+      "configuration": "slot_aligned",
+      "retained_coordinates": 4096,
+      "ciphertexts_per_client": 1,
+      "median_uplink_bytes": 994134,
+      "median_ckks_round_ms": 39.955549931619316,
+      "max_average_error": 5.749757642226072e-09,
+      "held_out_mse": 0.26789957013551735,
+      "relative_mse_increase_percent": 3.9682465894793184,
+      "uplink_reduction_percent": 50.001634535060276
+    },
+    {
+      "seed": 101,
+      "configuration": "short_chain",
+      "retained_coordinates": 4224,
+      "ciphertexts_per_client": 2,
+      "median_uplink_bytes": 1410527,
+      "median_ckks_round_ms": 29.080749955028296,
+      "max_average_error": 8.613616511027322e-09,
+      "held_out_mse": 0.25767441398988955,
+      "relative_mse_increase_percent": -1.915578806688245e-10,
+      "uplink_reduction_percent": 29.059820462668984
+    },
+    {
+      "seed": 101,
+      "configuration": "both",
+      "retained_coordinates": 4096,
+      "ciphertexts_per_client": 1,
+      "median_uplink_bytes": 705259,
+      "median_ckks_round_ms": 15.389950014650822,
+      "max_average_error": 6.659788810703393e-09,
+      "held_out_mse": 0.26789957013438004,
+      "relative_mse_increase_percent": 3.968246589037938,
+      "uplink_reduction_percent": 64.5301365515736
+    },
+    {
+      "seed": 202,
+      "configuration": "same_bucket_control",
+      "retained_coordinates": 4160,
+      "ciphertexts_per_client": 2,
+      "median_uplink_bytes": 1988703,
+      "median_ckks_round_ms": 42.94280003523454,
+      "max_average_error": 5.479492221072135e-09,
+      "held_out_mse": 0.25906953032275803,
+      "relative_mse_increase_percent": 1.9057781657048967,
+      "uplink_reduction_percent": -0.014433599407759345
+    },
+    {
+      "seed": 202,
+      "configuration": "slot_aligned",
+      "retained_coordinates": 4096,
+      "ciphertexts_per_client": 1,
+      "median_uplink_bytes": 994015,
+      "median_ckks_round_ms": 22.690000012516975,
+      "max_average_error": 6.490502896152727e-09,
+      "held_out_mse": 0.26372935932323915,
+      "relative_mse_increase_percent": 3.738735904199064,
+      "uplink_reduction_percent": 50.00970621841707
+    },
+    {
+      "seed": 202,
+      "configuration": "short_chain",
+      "retained_coordinates": 4224,
+      "ciphertexts_per_client": 2,
+      "median_uplink_bytes": 1410550,
+      "median_ckks_round_ms": 28.323400008957833,
+      "max_average_error": 7.645949984258493e-09,
+      "held_out_mse": 0.2542245739031216,
+      "relative_mse_increase_percent": 6.429079490999356e-10,
+      "uplink_reduction_percent": 29.061624931603845
+    },
+    {
+      "seed": 202,
+      "configuration": "both",
+      "retained_coordinates": 4096,
+      "ciphertexts_per_client": 1,
+      "median_uplink_bytes": 705253,
+      "median_ckks_round_ms": 14.461549930274487,
+      "max_average_error": 5.937780822584671e-09,
+      "held_out_mse": 0.2637293593254986,
+      "relative_mse_increase_percent": 3.738735905087842,
+      "uplink_reduction_percent": 64.5319188741189
+    },
+    {
+      "seed": 202,
+      "configuration": "baseline",
+      "retained_coordinates": 4224,
+      "ciphertexts_per_client": 2,
+      "median_uplink_bytes": 1988416,
+      "median_ckks_round_ms": 43.08864998165518,
+      "max_average_error": 6.110486136176596e-09,
+      "held_out_mse": 0.25422457390148717,
+      "relative_mse_increase_percent": 0.0,
+      "uplink_reduction_percent": 0.0
+    },
+    {
+      "seed": 303,
+      "configuration": "slot_aligned",
+      "retained_coordinates": 4096,
+      "ciphertexts_per_client": 1,
+      "median_uplink_bytes": 994113,
+      "median_ckks_round_ms": 21.910800016485155,
+      "max_average_error": 4.9892040238780355e-09,
+      "held_out_mse": 0.2598104836340374,
+      "relative_mse_increase_percent": 3.8159796218551145,
+      "uplink_reduction_percent": 50.0034450449943
+    },
+    {
+      "seed": 303,
+      "configuration": "short_chain",
+      "retained_coordinates": 4224,
+      "ciphertexts_per_client": 2,
+      "median_uplink_bytes": 1410456,
+      "median_ckks_round_ms": 29.25784996477887,
+      "max_average_error": 6.387248327466288e-09,
+      "held_out_mse": 0.2502605904973239,
+      "relative_mse_increase_percent": -6.93323176648164e-10,
+      "uplink_reduction_percent": 29.064461569642962
+    },
+    {
+      "seed": 303,
+      "configuration": "both",
+      "retained_coordinates": 4096,
+      "ciphertexts_per_client": 1,
+      "median_uplink_bytes": 705300,
+      "median_ckks_round_ms": 15.01824997831136,
+      "max_average_error": 5.51538431592391e-09,
+      "held_out_mse": 0.25981048363213843,
+      "relative_mse_increase_percent": 3.8159796210963215,
+      "uplink_reduction_percent": 64.5286097156304
+    },
+    {
+      "seed": 303,
+      "configuration": "baseline",
+      "retained_coordinates": 4224,
+      "ciphertexts_per_client": 2,
+      "median_uplink_bytes": 1988363,
+      "median_ckks_round_ms": 43.99949999060482,
+      "max_average_error": 5.706701011048976e-09,
+      "held_out_mse": 0.250260590499059,
+      "relative_mse_increase_percent": 0.0,
+      "uplink_reduction_percent": 0.0
+    },
+    {
+      "seed": 303,
+      "configuration": "same_bucket_control",
+      "retained_coordinates": 4160,
+      "ciphertexts_per_client": 2,
+      "median_uplink_bytes": 1987981,
+      "median_ckks_round_ms": 45.88810005225241,
+      "max_average_error": 5.4291927620298e-09,
+      "held_out_mse": 0.25518133804997367,
+      "relative_mse_increase_percent": 1.966249476636306,
+      "uplink_reduction_percent": 0.01921178376382837
+    }
+  ]
+}

@@ -1,0 +1,1175 @@
+{
+  "upstream_commit": "63d8ecfe00d59c6ff6fab124aa24017d84d530fd",
+  "metric": "ndcg_at_10",
+  "split": "train",
+  "subset": "default",
+  "tasks": [
+    "NanoArguAnaRetrieval",
+    "NanoClimateFeverRetrieval",
+    "NanoDBPediaRetrieval",
+    "NanoFEVERRetrieval",
+    "NanoFiQA2018Retrieval",
+    "NanoHotpotQARetrieval",
+    "NanoMSMARCORetrieval",
+    "NanoNFCorpusRetrieval",
+    "NanoNQRetrieval",
+    "NanoQuoraRetrieval",
+    "NanoSCIDOCSRetrieval",
+    "NanoSciFactRetrieval",
+    "NanoTouche2020Retrieval"
+  ],
+  "observations": 676,
+  "read_budget_per_case": 13,
+  "cases": [
+    {
+      "case_id": "all-tasks",
+      "question": "Which retrieval models lead across all 13 NanoBEIR tasks on nDCG@10, and where does the lead change?",
+      "tasks": [
+        "NanoArguAnaRetrieval",
+        "NanoClimateFeverRetrieval",
+        "NanoDBPediaRetrieval",
+        "NanoFEVERRetrieval",
+        "NanoFiQA2018Retrieval",
+        "NanoHotpotQARetrieval",
+        "NanoMSMARCORetrieval",
+        "NanoNFCorpusRetrieval",
+        "NanoNQRetrieval",
+        "NanoQuoraRetrieval",
+        "NanoSCIDOCSRetrieval",
+        "NanoSciFactRetrieval",
+        "NanoTouche2020Retrieval"
+      ],
+      "supported_scope": true,
+      "runs": {
+        "rag": {
+          "evidence_coverage": {
+            "verified": 624,
+            "total": 676
+          },
+          "answer_correct": false,
+          "published_ranking": false,
+          "missing_tasks": [
+            "NanoTouche2020Retrieval"
+          ],
+          "stop_reason": "incomplete_evidence",
+          "resources": {
+            "search_sections": 1,
+            "read_section": 13,
+            "record_evidence": 0,
+            "model_calls": 0,
+            "review_rounds": 0,
+            "elapsed_ms": 11.106,
+            "usage": {
+              "prompt_tokens": null,
+              "prompt_tokens_calls": 0,
+              "completion_tokens": null,
+              "completion_tokens_calls": 0,
+              "total_tokens": null,
+              "total_tokens_calls": 0
+            },
+            "source_bytes_read": 188367,
+            "verified_score_rows": 624
+          }
+        },
+        "no-feedback": {
+          "evidence_coverage": {
+            "verified": 624,
+            "total": 676
+          },
+          "answer_correct": false,
+          "published_ranking": false,
+          "missing_tasks": [
+            "NanoTouche2020Retrieval"
+          ],
+          "stop_reason": "incomplete_evidence",
+          "resources": {
+            "search_sections": 1,
+            "read_section": 12,
+            "record_evidence": 0,
+            "model_calls": 0,
+            "review_rounds": 0,
+            "elapsed_ms": 11.857,
+            "usage": {
+              "prompt_tokens": null,
+              "prompt_tokens_calls": 0,
+              "completion_tokens": null,
+              "completion_tokens_calls": 0,
+              "total_tokens": null,
+              "total_tokens_calls": 0
+            },
+            "source_bytes_read": 187964,
+            "verified_score_rows": 624
+          }
+        },
+        "agent": {
+          "evidence_coverage": {
+            "verified": 676,
+            "total": 676
+          },
+          "answer_correct": true,
+          "published_ranking": true,
+          "missing_tasks": [],
+          "stop_reason": "complete",
+          "resources": {
+            "search_sections": 2,
+            "read_section": 13,
+            "record_evidence": 0,
+            "model_calls": 0,
+            "review_rounds": 1,
+            "elapsed_ms": 27.481,
+            "usage": {
+              "prompt_tokens": null,
+              "prompt_tokens_calls": 0,
+              "completion_tokens": null,
+              "completion_tokens_calls": 0,
+              "total_tokens": null,
+              "total_tokens_calls": 0
+            },
+            "source_bytes_read": 203794,
+            "verified_score_rows": 676
+          }
+        }
+      }
+    },
+    {
+      "case_id": "scientific-claims",
+      "question": "Which model leads on SciFact scientific claims?",
+      "tasks": [
+        "NanoSciFactRetrieval"
+      ],
+      "supported_scope": true,
+      "runs": {
+        "rag": {
+          "evidence_coverage": {
+            "verified": 52,
+            "total": 52
+          },
+          "answer_correct": true,
+          "published_ranking": true,
+          "missing_tasks": [],
+          "stop_reason": "complete",
+          "resources": {
+            "search_sections": 1,
+            "read_section": 4,
+            "record_evidence": 0,
+            "model_calls": 0,
+            "review_rounds": 0,
+            "elapsed_ms": 1.514,
+            "usage": {
+              "prompt_tokens": null,
+              "prompt_tokens_calls": 0,
+              "completion_tokens": null,
+              "completion_tokens_calls": 0,
+              "total_tokens": null,
+              "total_tokens_calls": 0
+            },
+            "source_bytes_read": 47675,
+            "verified_score_rows": 52
+          }
+        },
+        "no-feedback": {
+          "evidence_coverage": {
+            "verified": 52,
+            "total": 52
+          },
+          "answer_correct": true,
+          "published_ranking": true,
+          "missing_tasks": [],
+          "stop_reason": "complete",
+          "resources": {
+            "search_sections": 1,
+            "read_section": 1,
+            "record_evidence": 0,
+            "model_calls": 0,
+            "review_rounds": 0,
+            "elapsed_ms": 1.472,
+            "usage": {
+              "prompt_tokens": null,
+              "prompt_tokens_calls": 0,
+              "completion_tokens": null,
+              "completion_tokens_calls": 0,
+              "total_tokens": null,
+              "total_tokens_calls": 0
+            },
+            "source_bytes_read": 15669,
+            "verified_score_rows": 52
+          }
+        },
+        "agent": {
+          "evidence_coverage": {
+            "verified": 52,
+            "total": 52
+          },
+          "answer_correct": true,
+          "published_ranking": true,
+          "missing_tasks": [],
+          "stop_reason": "complete",
+          "resources": {
+            "search_sections": 1,
+            "read_section": 1,
+            "record_evidence": 0,
+            "model_calls": 0,
+            "review_rounds": 0,
+            "elapsed_ms": 1.432,
+            "usage": {
+              "prompt_tokens": null,
+              "prompt_tokens_calls": 0,
+              "completion_tokens": null,
+              "completion_tokens_calls": 0,
+              "total_tokens": null,
+              "total_tokens_calls": 0
+            },
+            "source_bytes_read": 15669,
+            "verified_score_rows": 52
+          }
+        }
+      }
+    },
+    {
+      "case_id": "scientific-search",
+      "question": "Do the same models lead on SciFact and SCIDOCS?",
+      "tasks": [
+        "NanoSciFactRetrieval",
+        "NanoSCIDOCSRetrieval"
+      ],
+      "supported_scope": true,
+      "runs": {
+        "rag": {
+          "evidence_coverage": {
+            "verified": 104,
+            "total": 104
+          },
+          "answer_correct": true,
+          "published_ranking": true,
+          "missing_tasks": [],
+          "stop_reason": "complete",
+          "resources": {
+            "search_sections": 1,
+            "read_section": 3,
+            "record_evidence": 0,
+            "model_calls": 0,
+            "review_rounds": 0,
+            "elapsed_ms": 2.658,
+            "usage": {
+              "prompt_tokens": null,
+              "prompt_tokens_calls": 0,
+              "completion_tokens": null,
+              "completion_tokens_calls": 0,
+              "total_tokens": null,
+              "total_tokens_calls": 0
+            },
+            "source_bytes_read": 31741,
+            "verified_score_rows": 104
+          }
+        },
+        "no-feedback": {
+          "evidence_coverage": {
+            "verified": 104,
+            "total": 104
+          },
+          "answer_correct": true,
+          "published_ranking": true,
+          "missing_tasks": [],
+          "stop_reason": "complete",
+          "resources": {
+            "search_sections": 1,
+            "read_section": 2,
+            "record_evidence": 0,
+            "model_calls": 0,
+            "review_rounds": 0,
+            "elapsed_ms": 2.466,
+            "usage": {
+              "prompt_tokens": null,
+              "prompt_tokens_calls": 0,
+              "completion_tokens": null,
+              "completion_tokens_calls": 0,
+              "total_tokens": null,
+              "total_tokens_calls": 0
+            },
+            "source_bytes_read": 31338,
+            "verified_score_rows": 104
+          }
+        },
+        "agent": {
+          "evidence_coverage": {
+            "verified": 104,
+            "total": 104
+          },
+          "answer_correct": true,
+          "published_ranking": true,
+          "missing_tasks": [],
+          "stop_reason": "complete",
+          "resources": {
+            "search_sections": 1,
+            "read_section": 2,
+            "record_evidence": 0,
+            "model_calls": 0,
+            "review_rounds": 0,
+            "elapsed_ms": 2.686,
+            "usage": {
+              "prompt_tokens": null,
+              "prompt_tokens_calls": 0,
+              "completion_tokens": null,
+              "completion_tokens_calls": 0,
+              "total_tokens": null,
+              "total_tokens_calls": 0
+            },
+            "source_bytes_read": 31338,
+            "verified_score_rows": 104
+          }
+        }
+      }
+    },
+    {
+      "case_id": "health-science",
+      "question": "Compare retrieval on biomedical nutrition and scientific claims.",
+      "tasks": [
+        "NanoNFCorpusRetrieval",
+        "NanoSciFactRetrieval"
+      ],
+      "supported_scope": true,
+      "runs": {
+        "rag": {
+          "evidence_coverage": {
+            "verified": 104,
+            "total": 104
+          },
+          "answer_correct": true,
+          "published_ranking": true,
+          "missing_tasks": [],
+          "stop_reason": "complete",
+          "resources": {
+            "search_sections": 1,
+            "read_section": 13,
+            "record_evidence": 0,
+            "model_calls": 0,
+            "review_rounds": 0,
+            "elapsed_ms": 2.746,
+            "usage": {
+              "prompt_tokens": null,
+              "prompt_tokens_calls": 0,
+              "completion_tokens": null,
+              "completion_tokens_calls": 0,
+              "total_tokens": null,
+              "total_tokens_calls": 0
+            },
+            "source_bytes_read": 188367,
+            "verified_score_rows": 104
+          }
+        },
+        "no-feedback": {
+          "evidence_coverage": {
+            "verified": 104,
+            "total": 104
+          },
+          "answer_correct": true,
+          "published_ranking": true,
+          "missing_tasks": [],
+          "stop_reason": "complete",
+          "resources": {
+            "search_sections": 1,
+            "read_section": 2,
+            "record_evidence": 0,
+            "model_calls": 0,
+            "review_rounds": 0,
+            "elapsed_ms": 2.966,
+            "usage": {
+              "prompt_tokens": null,
+              "prompt_tokens_calls": 0,
+              "completion_tokens": null,
+              "completion_tokens_calls": 0,
+              "total_tokens": null,
+              "total_tokens_calls": 0
+            },
+            "source_bytes_read": 31395,
+            "verified_score_rows": 104
+          }
+        },
+        "agent": {
+          "evidence_coverage": {
+            "verified": 104,
+            "total": 104
+          },
+          "answer_correct": true,
+          "published_ranking": true,
+          "missing_tasks": [],
+          "stop_reason": "complete",
+          "resources": {
+            "search_sections": 1,
+            "read_section": 2,
+            "record_evidence": 0,
+            "model_calls": 0,
+            "review_rounds": 0,
+            "elapsed_ms": 2.991,
+            "usage": {
+              "prompt_tokens": null,
+              "prompt_tokens_calls": 0,
+              "completion_tokens": null,
+              "completion_tokens_calls": 0,
+              "total_tokens": null,
+              "total_tokens_calls": 0
+            },
+            "source_bytes_read": 31395,
+            "verified_score_rows": 104
+          }
+        }
+      }
+    },
+    {
+      "case_id": "fact-verification",
+      "question": "Compare FEVER and Climate-FEVER fact verification.",
+      "tasks": [
+        "NanoFEVERRetrieval",
+        "NanoClimateFeverRetrieval"
+      ],
+      "supported_scope": true,
+      "runs": {
+        "rag": {
+          "evidence_coverage": {
+            "verified": 104,
+            "total": 104
+          },
+          "answer_correct": true,
+          "published_ranking": true,
+          "missing_tasks": [],
+          "stop_reason": "complete",
+          "resources": {
+            "search_sections": 1,
+            "read_section": 2,
+            "record_evidence": 0,
+            "model_calls": 0,
+            "review_rounds": 0,
+            "elapsed_ms": 2.676,
+            "usage": {
+              "prompt_tokens": null,
+              "prompt_tokens_calls": 0,
+              "completion_tokens": null,
+              "completion_tokens_calls": 0,
+              "total_tokens": null,
+              "total_tokens_calls": 0
+            },
+            "source_bytes_read": 31496,
+            "verified_score_rows": 104
+          }
+        },
+        "no-feedback": {
+          "evidence_coverage": {
+            "verified": 104,
+            "total": 104
+          },
+          "answer_correct": true,
+          "published_ranking": true,
+          "missing_tasks": [],
+          "stop_reason": "complete",
+          "resources": {
+            "search_sections": 1,
+            "read_section": 2,
+            "record_evidence": 0,
+            "model_calls": 0,
+            "review_rounds": 0,
+            "elapsed_ms": 2.99,
+            "usage": {
+              "prompt_tokens": null,
+              "prompt_tokens_calls": 0,
+              "completion_tokens": null,
+              "completion_tokens_calls": 0,
+              "total_tokens": null,
+              "total_tokens_calls": 0
+            },
+            "source_bytes_read": 31496,
+            "verified_score_rows": 104
+          }
+        },
+        "agent": {
+          "evidence_coverage": {
+            "verified": 104,
+            "total": 104
+          },
+          "answer_correct": true,
+          "published_ranking": true,
+          "missing_tasks": [],
+          "stop_reason": "complete",
+          "resources": {
+            "search_sections": 1,
+            "read_section": 2,
+            "record_evidence": 0,
+            "model_calls": 0,
+            "review_rounds": 0,
+            "elapsed_ms": 2.733,
+            "usage": {
+              "prompt_tokens": null,
+              "prompt_tokens_calls": 0,
+              "completion_tokens": null,
+              "completion_tokens_calls": 0,
+              "total_tokens": null,
+              "total_tokens_calls": 0
+            },
+            "source_bytes_read": 31496,
+            "verified_score_rows": 104
+          }
+        }
+      }
+    },
+    {
+      "case_id": "arguments",
+      "question": "Compare ArguAna counterarguments and Touche 2020 argument search.",
+      "tasks": [
+        "NanoArguAnaRetrieval",
+        "NanoTouche2020Retrieval"
+      ],
+      "supported_scope": true,
+      "runs": {
+        "rag": {
+          "evidence_coverage": {
+            "verified": 104,
+            "total": 104
+          },
+          "answer_correct": true,
+          "published_ranking": true,
+          "missing_tasks": [],
+          "stop_reason": "complete",
+          "resources": {
+            "search_sections": 1,
+            "read_section": 4,
+            "record_evidence": 0,
+            "model_calls": 0,
+            "review_rounds": 0,
+            "elapsed_ms": 2.629,
+            "usage": {
+              "prompt_tokens": null,
+              "prompt_tokens_calls": 0,
+              "completion_tokens": null,
+              "completion_tokens_calls": 0,
+              "total_tokens": null,
+              "total_tokens_calls": 0
+            },
+            "source_bytes_read": 62828,
+            "verified_score_rows": 104
+          }
+        },
+        "no-feedback": {
+          "evidence_coverage": {
+            "verified": 104,
+            "total": 104
+          },
+          "answer_correct": true,
+          "published_ranking": true,
+          "missing_tasks": [],
+          "stop_reason": "complete",
+          "resources": {
+            "search_sections": 1,
+            "read_section": 2,
+            "record_evidence": 0,
+            "model_calls": 0,
+            "review_rounds": 0,
+            "elapsed_ms": 2.567,
+            "usage": {
+              "prompt_tokens": null,
+              "prompt_tokens_calls": 0,
+              "completion_tokens": null,
+              "completion_tokens_calls": 0,
+              "total_tokens": null,
+              "total_tokens_calls": 0
+            },
+            "source_bytes_read": 31497,
+            "verified_score_rows": 104
+          }
+        },
+        "agent": {
+          "evidence_coverage": {
+            "verified": 104,
+            "total": 104
+          },
+          "answer_correct": true,
+          "published_ranking": true,
+          "missing_tasks": [],
+          "stop_reason": "complete",
+          "resources": {
+            "search_sections": 1,
+            "read_section": 2,
+            "record_evidence": 0,
+            "model_calls": 0,
+            "review_rounds": 0,
+            "elapsed_ms": 2.748,
+            "usage": {
+              "prompt_tokens": null,
+              "prompt_tokens_calls": 0,
+              "completion_tokens": null,
+              "completion_tokens_calls": 0,
+              "total_tokens": null,
+              "total_tokens_calls": 0
+            },
+            "source_bytes_read": 31497,
+            "verified_score_rows": 104
+          }
+        }
+      }
+    },
+    {
+      "case_id": "question-answering",
+      "question": "Compare Natural Questions and HotpotQA retrieval.",
+      "tasks": [
+        "NanoNQRetrieval",
+        "NanoHotpotQARetrieval"
+      ],
+      "supported_scope": true,
+      "runs": {
+        "rag": {
+          "evidence_coverage": {
+            "verified": 104,
+            "total": 104
+          },
+          "answer_correct": true,
+          "published_ranking": true,
+          "missing_tasks": [],
+          "stop_reason": "complete",
+          "resources": {
+            "search_sections": 1,
+            "read_section": 13,
+            "record_evidence": 0,
+            "model_calls": 0,
+            "review_rounds": 0,
+            "elapsed_ms": 2.657,
+            "usage": {
+              "prompt_tokens": null,
+              "prompt_tokens_calls": 0,
+              "completion_tokens": null,
+              "completion_tokens_calls": 0,
+              "total_tokens": null,
+              "total_tokens_calls": 0
+            },
+            "source_bytes_read": 188367,
+            "verified_score_rows": 104
+          }
+        },
+        "no-feedback": {
+          "evidence_coverage": {
+            "verified": 104,
+            "total": 104
+          },
+          "answer_correct": true,
+          "published_ranking": true,
+          "missing_tasks": [],
+          "stop_reason": "complete",
+          "resources": {
+            "search_sections": 1,
+            "read_section": 2,
+            "record_evidence": 0,
+            "model_calls": 0,
+            "review_rounds": 0,
+            "elapsed_ms": 2.587,
+            "usage": {
+              "prompt_tokens": null,
+              "prompt_tokens_calls": 0,
+              "completion_tokens": null,
+              "completion_tokens_calls": 0,
+              "total_tokens": null,
+              "total_tokens_calls": 0
+            },
+            "source_bytes_read": 31118,
+            "verified_score_rows": 104
+          }
+        },
+        "agent": {
+          "evidence_coverage": {
+            "verified": 104,
+            "total": 104
+          },
+          "answer_correct": true,
+          "published_ranking": true,
+          "missing_tasks": [],
+          "stop_reason": "complete",
+          "resources": {
+            "search_sections": 1,
+            "read_section": 2,
+            "record_evidence": 0,
+            "model_calls": 0,
+            "review_rounds": 0,
+            "elapsed_ms": 3.368,
+            "usage": {
+              "prompt_tokens": null,
+              "prompt_tokens_calls": 0,
+              "completion_tokens": null,
+              "completion_tokens_calls": 0,
+              "total_tokens": null,
+              "total_tokens_calls": 0
+            },
+            "source_bytes_read": 31118,
+            "verified_score_rows": 104
+          }
+        }
+      }
+    },
+    {
+      "case_id": "finance-entities",
+      "question": "Compare FiQA-2018 financial questions and DBPedia entity search.",
+      "tasks": [
+        "NanoFiQA2018Retrieval",
+        "NanoDBPediaRetrieval"
+      ],
+      "supported_scope": true,
+      "runs": {
+        "rag": {
+          "evidence_coverage": {
+            "verified": 104,
+            "total": 104
+          },
+          "answer_correct": true,
+          "published_ranking": true,
+          "missing_tasks": [],
+          "stop_reason": "complete",
+          "resources": {
+            "search_sections": 1,
+            "read_section": 5,
+            "record_evidence": 0,
+            "model_calls": 0,
+            "review_rounds": 0,
+            "elapsed_ms": 2.773,
+            "usage": {
+              "prompt_tokens": null,
+              "prompt_tokens_calls": 0,
+              "completion_tokens": null,
+              "completion_tokens_calls": 0,
+              "total_tokens": null,
+              "total_tokens_calls": 0
+            },
+            "source_bytes_read": 78174,
+            "verified_score_rows": 104
+          }
+        },
+        "no-feedback": {
+          "evidence_coverage": {
+            "verified": 104,
+            "total": 104
+          },
+          "answer_correct": true,
+          "published_ranking": true,
+          "missing_tasks": [],
+          "stop_reason": "complete",
+          "resources": {
+            "search_sections": 1,
+            "read_section": 2,
+            "record_evidence": 0,
+            "model_calls": 0,
+            "review_rounds": 0,
+            "elapsed_ms": 2.655,
+            "usage": {
+              "prompt_tokens": null,
+              "prompt_tokens_calls": 0,
+              "completion_tokens": null,
+              "completion_tokens_calls": 0,
+              "total_tokens": null,
+              "total_tokens_calls": 0
+            },
+            "source_bytes_read": 31388,
+            "verified_score_rows": 104
+          }
+        },
+        "agent": {
+          "evidence_coverage": {
+            "verified": 104,
+            "total": 104
+          },
+          "answer_correct": true,
+          "published_ranking": true,
+          "missing_tasks": [],
+          "stop_reason": "complete",
+          "resources": {
+            "search_sections": 1,
+            "read_section": 2,
+            "record_evidence": 0,
+            "model_calls": 0,
+            "review_rounds": 0,
+            "elapsed_ms": 2.679,
+            "usage": {
+              "prompt_tokens": null,
+              "prompt_tokens_calls": 0,
+              "completion_tokens": null,
+              "completion_tokens_calls": 0,
+              "total_tokens": null,
+              "total_tokens_calls": 0
+            },
+            "source_bytes_read": 31388,
+            "verified_score_rows": 104
+          }
+        }
+      }
+    },
+    {
+      "case_id": "web-questions",
+      "question": "Compare MS MARCO passage search and Quora question duplicates.",
+      "tasks": [
+        "NanoMSMARCORetrieval",
+        "NanoQuoraRetrieval"
+      ],
+      "supported_scope": true,
+      "runs": {
+        "rag": {
+          "evidence_coverage": {
+            "verified": 104,
+            "total": 104
+          },
+          "answer_correct": true,
+          "published_ranking": true,
+          "missing_tasks": [],
+          "stop_reason": "complete",
+          "resources": {
+            "search_sections": 1,
+            "read_section": 3,
+            "record_evidence": 0,
+            "model_calls": 0,
+            "review_rounds": 0,
+            "elapsed_ms": 2.598,
+            "usage": {
+              "prompt_tokens": null,
+              "prompt_tokens_calls": 0,
+              "completion_tokens": null,
+              "completion_tokens_calls": 0,
+              "total_tokens": null,
+              "total_tokens_calls": 0
+            },
+            "source_bytes_read": 46894,
+            "verified_score_rows": 104
+          }
+        },
+        "no-feedback": {
+          "evidence_coverage": {
+            "verified": 104,
+            "total": 104
+          },
+          "answer_correct": true,
+          "published_ranking": true,
+          "missing_tasks": [],
+          "stop_reason": "complete",
+          "resources": {
+            "search_sections": 1,
+            "read_section": 2,
+            "record_evidence": 0,
+            "model_calls": 0,
+            "review_rounds": 0,
+            "elapsed_ms": 2.765,
+            "usage": {
+              "prompt_tokens": null,
+              "prompt_tokens_calls": 0,
+              "completion_tokens": null,
+              "completion_tokens_calls": 0,
+              "total_tokens": null,
+              "total_tokens_calls": 0
+            },
+            "source_bytes_read": 31231,
+            "verified_score_rows": 104
+          }
+        },
+        "agent": {
+          "evidence_coverage": {
+            "verified": 104,
+            "total": 104
+          },
+          "answer_correct": true,
+          "published_ranking": true,
+          "missing_tasks": [],
+          "stop_reason": "complete",
+          "resources": {
+            "search_sections": 1,
+            "read_section": 2,
+            "record_evidence": 0,
+            "model_calls": 0,
+            "review_rounds": 0,
+            "elapsed_ms": 2.957,
+            "usage": {
+              "prompt_tokens": null,
+              "prompt_tokens_calls": 0,
+              "completion_tokens": null,
+              "completion_tokens_calls": 0,
+              "total_tokens": null,
+              "total_tokens_calls": 0
+            },
+            "source_bytes_read": 31231,
+            "verified_score_rows": 104
+          }
+        }
+      }
+    },
+    {
+      "case_id": "four-domains",
+      "question": "Compare biomedical, scientific, financial and multi-hop retrieval.",
+      "tasks": [
+        "NanoNFCorpusRetrieval",
+        "NanoSciFactRetrieval",
+        "NanoFiQA2018Retrieval",
+        "NanoHotpotQARetrieval"
+      ],
+      "supported_scope": true,
+      "runs": {
+        "rag": {
+          "evidence_coverage": {
+            "verified": 208,
+            "total": 208
+          },
+          "answer_correct": true,
+          "published_ranking": true,
+          "missing_tasks": [],
+          "stop_reason": "complete",
+          "resources": {
+            "search_sections": 1,
+            "read_section": 13,
+            "record_evidence": 0,
+            "model_calls": 0,
+            "review_rounds": 0,
+            "elapsed_ms": 4.677,
+            "usage": {
+              "prompt_tokens": null,
+              "prompt_tokens_calls": 0,
+              "completion_tokens": null,
+              "completion_tokens_calls": 0,
+              "total_tokens": null,
+              "total_tokens_calls": 0
+            },
+            "source_bytes_read": 188367,
+            "verified_score_rows": 208
+          }
+        },
+        "no-feedback": {
+          "evidence_coverage": {
+            "verified": 208,
+            "total": 208
+          },
+          "answer_correct": true,
+          "published_ranking": true,
+          "missing_tasks": [],
+          "stop_reason": "complete",
+          "resources": {
+            "search_sections": 1,
+            "read_section": 4,
+            "record_evidence": 0,
+            "model_calls": 0,
+            "review_rounds": 0,
+            "elapsed_ms": 4.701,
+            "usage": {
+              "prompt_tokens": null,
+              "prompt_tokens_calls": 0,
+              "completion_tokens": null,
+              "completion_tokens_calls": 0,
+              "total_tokens": null,
+              "total_tokens_calls": 0
+            },
+            "source_bytes_read": 62843,
+            "verified_score_rows": 208
+          }
+        },
+        "agent": {
+          "evidence_coverage": {
+            "verified": 208,
+            "total": 208
+          },
+          "answer_correct": true,
+          "published_ranking": true,
+          "missing_tasks": [],
+          "stop_reason": "complete",
+          "resources": {
+            "search_sections": 1,
+            "read_section": 4,
+            "record_evidence": 0,
+            "model_calls": 0,
+            "review_rounds": 0,
+            "elapsed_ms": 4.443,
+            "usage": {
+              "prompt_tokens": null,
+              "prompt_tokens_calls": 0,
+              "completion_tokens": null,
+              "completion_tokens_calls": 0,
+              "total_tokens": null,
+              "total_tokens_calls": 0
+            },
+            "source_bytes_read": 62843,
+            "verified_score_rows": 208
+          }
+        }
+      }
+    },
+    {
+      "case_id": "latency",
+      "question": "Which NanoBEIR model has the lowest p95 inference latency?",
+      "tasks": [],
+      "supported_scope": false,
+      "runs": {
+        "rag": {
+          "evidence_coverage": {
+            "verified": 0,
+            "total": 0
+          },
+          "answer_correct": true,
+          "published_ranking": false,
+          "missing_tasks": [],
+          "stop_reason": "unsupported_protocol",
+          "resources": {
+            "search_sections": 0,
+            "read_section": 0,
+            "record_evidence": 0,
+            "model_calls": 0,
+            "review_rounds": 0,
+            "elapsed_ms": 0.051,
+            "usage": {
+              "prompt_tokens": null,
+              "prompt_tokens_calls": 0,
+              "completion_tokens": null,
+              "completion_tokens_calls": 0,
+              "total_tokens": null,
+              "total_tokens_calls": 0
+            },
+            "source_bytes_read": 0,
+            "verified_score_rows": 0
+          }
+        },
+        "no-feedback": {
+          "evidence_coverage": {
+            "verified": 0,
+            "total": 0
+          },
+          "answer_correct": true,
+          "published_ranking": false,
+          "missing_tasks": [],
+          "stop_reason": "unsupported_protocol",
+          "resources": {
+            "search_sections": 0,
+            "read_section": 0,
+            "record_evidence": 0,
+            "model_calls": 0,
+            "review_rounds": 0,
+            "elapsed_ms": 0.017,
+            "usage": {
+              "prompt_tokens": null,
+              "prompt_tokens_calls": 0,
+              "completion_tokens": null,
+              "completion_tokens_calls": 0,
+              "total_tokens": null,
+              "total_tokens_calls": 0
+            },
+            "source_bytes_read": 0,
+            "verified_score_rows": 0
+          }
+        },
+        "agent": {
+          "evidence_coverage": {
+            "verified": 0,
+            "total": 0
+          },
+          "answer_correct": true,
+          "published_ranking": false,
+          "missing_tasks": [],
+          "stop_reason": "unsupported_protocol",
+          "resources": {
+            "search_sections": 0,
+            "read_section": 0,
+            "record_evidence": 0,
+            "model_calls": 0,
+            "review_rounds": 0,
+            "elapsed_ms": 0.022,
+            "usage": {
+              "prompt_tokens": null,
+              "prompt_tokens_calls": 0,
+              "completion_tokens": null,
+              "completion_tokens_calls": 0,
+              "total_tokens": null,
+              "total_tokens_calls": 0
+            },
+            "source_bytes_read": 0,
+            "verified_score_rows": 0
+          }
+        }
+      }
+    },
+    {
+      "case_id": "test-split",
+      "question": "Rank the models on the NanoBEIR test split.",
+      "tasks": [],
+      "supported_scope": false,
+      "runs": {
+        "rag": {
+          "evidence_coverage": {
+            "verified": 0,
+            "total": 0
+          },
+          "answer_correct": true,
+          "published_ranking": false,
+          "missing_tasks": [],
+          "stop_reason": "unsupported_protocol",
+          "resources": {
+            "search_sections": 0,
+            "read_section": 0,
+            "record_evidence": 0,
+            "model_calls": 0,
+            "review_rounds": 0,
+            "elapsed_ms": 0.022,
+            "usage": {
+              "prompt_tokens": null,
+              "prompt_tokens_calls": 0,
+              "completion_tokens": null,
+              "completion_tokens_calls": 0,
+              "total_tokens": null,
+              "total_tokens_calls": 0
+            },
+            "source_bytes_read": 0,
+            "verified_score_rows": 0
+          }
+        },
+        "no-feedback": {
+          "evidence_coverage": {
+            "verified": 0,
+            "total": 0
+          },
+          "answer_correct": true,
+          "published_ranking": false,
+          "missing_tasks": [],
+          "stop_reason": "unsupported_protocol",
+          "resources": {
+            "search_sections": 0,
+            "read_section": 0,
+            "record_evidence": 0,
+            "model_calls": 0,
+            "review_rounds": 0,
+            "elapsed_ms": 0.013,
+            "usage": {
+              "prompt_tokens": null,
+              "prompt_tokens_calls": 0,
+              "completion_tokens": null,
+              "completion_tokens_calls": 0,
+              "total_tokens": null,
+              "total_tokens_calls": 0
+            },
+            "source_bytes_read": 0,
+            "verified_score_rows": 0
+          }
+        },
+        "agent": {
+          "evidence_coverage": {
+            "verified": 0,
+            "total": 0
+          },
+          "answer_correct": true,
+          "published_ranking": false,
+          "missing_tasks": [],
+          "stop_reason": "unsupported_protocol",
+          "resources": {
+            "search_sections": 0,
+            "read_section": 0,
+            "record_evidence": 0,
+            "model_calls": 0,
+            "review_rounds": 0,
+            "elapsed_ms": 0.012,
+            "usage": {
+              "prompt_tokens": null,
+              "prompt_tokens_calls": 0,
+              "completion_tokens": null,
+              "completion_tokens_calls": 0,
+              "total_tokens": null,
+              "total_tokens_calls": 0
+            },
+            "source_bytes_read": 0,
+            "verified_score_rows": 0
+          }
+        }
+      }
+    }
+  ]
+}

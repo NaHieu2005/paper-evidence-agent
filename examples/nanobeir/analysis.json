@@ -1,0 +1,1186 @@
+{
+  "upstream_commit": "63d8ecfe00d59c6ff6fab124aa24017d84d530fd",
+  "metric": "ndcg_at_10",
+  "split": "train",
+  "subset": "default",
+  "tasks": [
+    "NanoArguAnaRetrieval",
+    "NanoClimateFeverRetrieval",
+    "NanoDBPediaRetrieval",
+    "NanoFEVERRetrieval",
+    "NanoFiQA2018Retrieval",
+    "NanoHotpotQARetrieval",
+    "NanoMSMARCORetrieval",
+    "NanoNFCorpusRetrieval",
+    "NanoNQRetrieval",
+    "NanoQuoraRetrieval",
+    "NanoSCIDOCSRetrieval",
+    "NanoSciFactRetrieval",
+    "NanoTouche2020Retrieval"
+  ],
+  "observations": 676,
+  "read_budget_per_case": 13,
+  "cohorts": {
+    "C1": {
+      "revisions": {
+        "NanoArguAnaRetrieval": "63ac9f026e8f6b85dc0622f3d630ed7a1758e9ec",
+        "NanoClimateFeverRetrieval": "ccb5552bc17e87afe0f9479fb4346898213a71db",
+        "NanoDBPediaRetrieval": "2d088f80d7a640eac0be5c66408d68c3f782baa1",
+        "NanoFEVERRetrieval": "a6490dfeed0f13c2a052e39c6ddaeb6086afd4a8",
+        "NanoFiQA2018Retrieval": "ede84da4793cd2d4e61bba0dd08fc58de90f3681",
+        "NanoHotpotQARetrieval": "a38a2615f29adba8b47a42905031aa9c137d8fae",
+        "NanoMSMARCORetrieval": "5a5aa0c3df65d6883d85c8f5cdc88e679633595e",
+        "NanoNFCorpusRetrieval": "2eec9d63140fb9af7c75ad0fdbf6350aaf20e94e",
+        "NanoNQRetrieval": "e3973b405feb9e94d07fd971d690d24d7f45264a",
+        "NanoQuoraRetrieval": "3ee153e5710da83a7f35df0cb1db4a0ad036072a",
+        "NanoSCIDOCSRetrieval": "cf39b8741a6f2e984d0b8f4796b2dd5bb65390f9",
+        "NanoSciFactRetrieval": "8c5f7bbe90bb865f46c67710221afa7d9096251b",
+        "NanoTouche2020Retrieval": "ff81c0caff8b6febe1495eae9f2ca3eddad074b8"
+      },
+      "models": [
+        [
+          "Alibaba-NLP/gte-Qwen2-1.5B-instruct",
+          "c6c1b92f4a3e1b92b326ad29dd3c8433457df8dd"
+        ],
+        [
+          "Alibaba-NLP/gte-Qwen2-7B-instruct",
+          "e26182b2122f4435e8b3ebecbf363990f409b45b"
+        ],
+        [
+          "BAAI/bge-base-en-v1.5",
+          "a5beb1e3e68b9ab74eb54cfd186867f64f240e1a"
+        ],
+        [
+          "BAAI/bge-large-en-v1.5",
+          "d4aa6901d3a41ba39fb536a557fa166f842b0e09"
+        ],
+        [
+          "BAAI/bge-small-en-v1.5",
+          "5c38ec7c405ec4b44b94cc5a9bb96e735b38267a"
+        ],
+        [
+          "DataScience-UIBK/uibk-embedding-v1",
+          "b18df82e77306006a1dd0162199f6dfeacb5492e"
+        ],
+        [
+          "IEITYuan/Yuan-embedding-2.0-en",
+          "b2fd15da3bcae3473c8529593825c15068f09fce"
+        ],
+        [
+          "KaLM-Embedding/KaLM-embedding-multilingual-mini-instruct-v2.5",
+          "6a4cfc1084cb459ebd4729b53a8656a61448c720"
+        ],
+        [
+          "Mihaiii/Bulbasaur",
+          "6876f839e18ae36224049a41194a431953f08747"
+        ],
+        [
+          "Mihaiii/gte-micro-v4",
+          "78e1a4b348f8524c3ab2e3e3475788f5adb8c98f"
+        ],
+        [
+          "MongoDB/mdbr-leaf-mt",
+          "66c47ba6d753efc208d54412b5af6c744a39a4df"
+        ],
+        [
+          "Qwen/Qwen3-Embedding-0.6B",
+          "b22da495047858cce924d27d76261e96be6febc0"
+        ],
+        [
+          "Qwen/Qwen3-Embedding-4B",
+          "636cd9bf47d976946cdbb2b0c3ca0cb2f8eea5ff"
+        ],
+        [
+          "Qwen/Qwen3-Embedding-8B",
+          "4e423935c619ae4df87b646a3ce949610c66241c"
+        ],
+        [
+          "Snowflake/snowflake-arctic-embed-l",
+          "9a9e5834d2e89cdd8bb72b64111dde496e4fe78c"
+        ],
+        [
+          "Snowflake/snowflake-arctic-embed-m",
+          "cc17beacbac32366782584c8752220405a0f3f40"
+        ],
+        [
+          "Snowflake/snowflake-arctic-embed-xs",
+          "742da4f66e1823b5b4dbe6c320a1375a1fd85f9e"
+        ],
+        [
+          "ai-sage/Giga-Embeddings-instruct-10B-A1.8B-0826",
+          "025be2d75c0f5d978c4945749e8125f12cf6e9d9"
+        ],
+        [
+          "ai-sage/Giga-Embeddings-instruct-3B-0826",
+          "fc038d2185236427de311026532be6c167e4030b"
+        ],
+        [
+          "avsolatorio/GIST-small-Embedding-v0",
+          "d6c4190f9e01b9994dc7cac99cf2f2b85cfb57bc"
+        ],
+        [
+          "codefuse-ai/F2LLM-1.7B",
+          "fdce0e09655f42cea26f7f66f5a70cd4507ea45c"
+        ],
+        [
+          "codefuse-ai/F2LLM-4B",
+          "9fe95901ed2b6b59dd7673d6e93c9d76766a1e25"
+        ],
+        [
+          "google/embeddinggemma-300m",
+          "64614b0b8b64f0c6c1e52b07e4e9a4e8fe4d2da2"
+        ],
+        [
+          "infgrad/Jasper-Token-Compression-600M",
+          "06a100f753a5a96d9e583b3af79c6fcdfacc4719"
+        ],
+        [
+          "intfloat/e5-base-v2",
+          "1c644c92ad3ba1efdad3f1451a637716616a20e8"
+        ],
+        [
+          "intfloat/e5-large-v2",
+          "b322e09026e4ea05f42beadf4d661fb4e101d311"
+        ],
+        [
+          "intfloat/e5-mistral-7b-instruct",
+          "07163b72af1488142a360786df853f237b1a3ca1"
+        ],
+        [
+          "intfloat/e5-small-v2",
+          "dca8b1a9dae0d4575df2bf423a5edb485a431236"
+        ],
+        [
+          "jinaai/jina-embeddings-v5-text-small",
+          "dd76d535f5447ca3897a9c893fb1e612ead98192"
+        ],
+        [
+          "microsoft/harrier-oss-v1-270m",
+          "31de22b673913c7d658c0f03f792d77c2dcf8ebd"
+        ],
+        [
+          "minishlab/potion-base-32M",
+          "1e5a03f8eeb2c98b928fbbd846f22f816360919f"
+        ],
+        [
+          "mteb/baseline-bm25s-subword",
+          "0_1_0"
+        ],
+        [
+          "nvidia/NV-Embed-v2",
+          "7604d305b621f14095a1aa23d351674c2859553a"
+        ],
+        [
+          "prdev/mini-gte",
+          "7fbe6f9b4cc42615e0747299f837ad7769025492"
+        ]
+      ]
+    },
+    "C2": {
+      "revisions": {
+        "NanoArguAnaRetrieval": "8f4a982d470a32c45817738b9d29042ca55d75ad",
+        "NanoClimateFeverRetrieval": "96741bfa30b9f56db8c9eb7d08e775ed6474f206",
+        "NanoDBPediaRetrieval": "438f1c25129f05db6238699b5afdc9c6b58d2096",
+        "NanoFEVERRetrieval": "a8bfdf1bf15181167a7e22e69cf8754bdea9b4c8",
+        "NanoFiQA2018Retrieval": "4163ba032953d5044a7a6244261413f609c14342",
+        "NanoHotpotQARetrieval": "d79c0cdda980aba54842756770928035e1b61a51",
+        "NanoMSMARCORetrieval": "7b8ff22f2771dc65ac5b439f222eb19a1f56abda",
+        "NanoNFCorpusRetrieval": "dd542a7efb9ad2136b9e00768b60fca9038f8156",
+        "NanoNQRetrieval": "77540146379abf95df8326a3c5bb9eb21c7146c3",
+        "NanoQuoraRetrieval": "2ab2d73e6c862026282808b913a34f4136928545",
+        "NanoSCIDOCSRetrieval": "484eb90549fc3f0b9c42b3551e80ceb999515537",
+        "NanoSciFactRetrieval": "309f1d1ae3ae2e092444a8a0c25bed59b82318bc",
+        "NanoTouche2020Retrieval": "0d2f26ed8c5ad309f95c7f9499c70a40e140fccd"
+      },
+      "models": [
+        [
+          "codefuse-ai/F2LLM-v2-0.6B",
+          "54b4e2dc74e01be7126d4cf5f016af6b21edc563"
+        ],
+        [
+          "codefuse-ai/F2LLM-v2-1.7B",
+          "3766d46e7a68545ed6190c15330983f9b39ab718"
+        ],
+        [
+          "codefuse-ai/F2LLM-v2-14B",
+          "e42037a37e12999db44ce8e1a0e63c366c273f6a"
+        ],
+        [
+          "codefuse-ai/F2LLM-v2-160M",
+          "9eb35007d12e8624e6bf3e9e35d2255b5269597f"
+        ],
+        [
+          "codefuse-ai/F2LLM-v2-330M",
+          "b0e8e19bdf603b9826422852572c0d18d482c414"
+        ],
+        [
+          "codefuse-ai/F2LLM-v2-4B",
+          "e04d1a04f4a0e154bf43969d3dcc596bbd92b1f8"
+        ],
+        [
+          "codefuse-ai/F2LLM-v2-80M",
+          "35baae5091e26211dbe628f1723448c146fafdf2"
+        ],
+        [
+          "codefuse-ai/F2LLM-v2-8B",
+          "5ac7d57351026337281e8e6a23e05cce16e79415"
+        ],
+        [
+          "hotchpotch/bekko-embedding-v1-a25m",
+          "aede922b27c1751d091b1e26c86dc82446a46cb4"
+        ],
+        [
+          "hotchpotch/bekko-embedding-v1-a8m",
+          "a8cedb6b46fad5df6f10e1c94750ff62e298fbd2"
+        ],
+        [
+          "infly/inf-retriever-v1",
+          "cb70ca7c31dfa866b2eff2dad229c144d8ddfd91"
+        ],
+        [
+          "infly/inf-retriever-v1-1.5b",
+          "c9c05c2dd50707a486966ba81703021ae2094a06"
+        ],
+        [
+          "intfloat/multilingual-e5-small",
+          "fd1525a9fd15316a2d503bf26ab031a61d056e98"
+        ],
+        [
+          "minishlab/potion-multilingual-128M",
+          "38ebd7f10f71e67fa8db898290f92b82e9cfff2a"
+        ],
+        [
+          "mteb/baseline-bm25s",
+          "0_1_10"
+        ],
+        [
+          "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+          "bf3bf13ab40c3157080a7ab344c831b9ad18b5eb"
+        ],
+        [
+          "sentence-transformers/static-retrieval-mrl-en-v1",
+          "f60985c706f192d45d218078e49e5a8b6f15283a"
+        ],
+        [
+          "sentence-transformers/static-similarity-mrl-multilingual-v1",
+          "7264ea07c5365a11d7e6d87dbb6195889a13054f"
+        ]
+      ]
+    }
+  },
+  "incomplete_models": [],
+  "missing_tasks": [],
+  "results": {
+    "C1": {
+      "rankings": [
+        {
+          "model": [
+            "Qwen/Qwen3-Embedding-8B",
+            "4e423935c619ae4df87b646a3ce949610c66241c"
+          ],
+          "mean": "0.7159261538461538461538461538"
+        },
+        {
+          "model": [
+            "nvidia/NV-Embed-v2",
+            "7604d305b621f14095a1aa23d351674c2859553a"
+          ],
+          "mean": "0.7146184615384615384615384615"
+        },
+        {
+          "model": [
+            "Alibaba-NLP/gte-Qwen2-7B-instruct",
+            "e26182b2122f4435e8b3ebecbf363990f409b45b"
+          ],
+          "mean": "0.7139330769230769230769230769"
+        },
+        {
+          "model": [
+            "DataScience-UIBK/uibk-embedding-v1",
+            "b18df82e77306006a1dd0162199f6dfeacb5492e"
+          ],
+          "mean": "0.7054992307692307692307692308"
+        },
+        {
+          "model": [
+            "Qwen/Qwen3-Embedding-4B",
+            "636cd9bf47d976946cdbb2b0c3ca0cb2f8eea5ff"
+          ],
+          "mean": "0.7009084615384615384615384615"
+        },
+        {
+          "model": [
+            "codefuse-ai/F2LLM-4B",
+            "9fe95901ed2b6b59dd7673d6e93c9d76766a1e25"
+          ],
+          "mean": "0.6868907692307692307692307692"
+        },
+        {
+          "model": [
+            "infgrad/Jasper-Token-Compression-600M",
+            "06a100f753a5a96d9e583b3af79c6fcdfacc4719"
+          ],
+          "mean": "0.6859130769230769230769230769"
+        },
+        {
+          "model": [
+            "codefuse-ai/F2LLM-1.7B",
+            "fdce0e09655f42cea26f7f66f5a70cd4507ea45c"
+          ],
+          "mean": "0.6829015384615384615384615385"
+        },
+        {
+          "model": [
+            "ai-sage/Giga-Embeddings-instruct-3B-0826",
+            "fc038d2185236427de311026532be6c167e4030b"
+          ],
+          "mean": "0.68046"
+        },
+        {
+          "model": [
+            "ai-sage/Giga-Embeddings-instruct-10B-A1.8B-0826",
+            "025be2d75c0f5d978c4945749e8125f12cf6e9d9"
+          ],
+          "mean": "0.6797115384615384615384615385"
+        },
+        {
+          "model": [
+            "IEITYuan/Yuan-embedding-2.0-en",
+            "b2fd15da3bcae3473c8529593825c15068f09fce"
+          ],
+          "mean": "0.67622"
+        },
+        {
+          "model": [
+            "jinaai/jina-embeddings-v5-text-small",
+            "dd76d535f5447ca3897a9c893fb1e612ead98192"
+          ],
+          "mean": "0.6715030769230769230769230769"
+        },
+        {
+          "model": [
+            "intfloat/e5-mistral-7b-instruct",
+            "07163b72af1488142a360786df853f237b1a3ca1"
+          ],
+          "mean": "0.6624753846153846153846153846"
+        },
+        {
+          "model": [
+            "BAAI/bge-large-en-v1.5",
+            "d4aa6901d3a41ba39fb536a557fa166f842b0e09"
+          ],
+          "mean": "0.6591184615384615384615384615"
+        },
+        {
+          "model": [
+            "Qwen/Qwen3-Embedding-0.6B",
+            "b22da495047858cce924d27d76261e96be6febc0"
+          ],
+          "mean": "0.6575061538461538461538461538"
+        },
+        {
+          "model": [
+            "google/embeddinggemma-300m",
+            "64614b0b8b64f0c6c1e52b07e4e9a4e8fe4d2da2"
+          ],
+          "mean": "0.6558992307692307692307692308"
+        },
+        {
+          "model": [
+            "Snowflake/snowflake-arctic-embed-l",
+            "9a9e5834d2e89cdd8bb72b64111dde496e4fe78c"
+          ],
+          "mean": "0.6535561538461538461538461538"
+        },
+        {
+          "model": [
+            "Alibaba-NLP/gte-Qwen2-1.5B-instruct",
+            "c6c1b92f4a3e1b92b326ad29dd3c8433457df8dd"
+          ],
+          "mean": "0.6502038461538461538461538462"
+        },
+        {
+          "model": [
+            "microsoft/harrier-oss-v1-270m",
+            "31de22b673913c7d658c0f03f792d77c2dcf8ebd"
+          ],
+          "mean": "0.6485076923076923076923076923"
+        },
+        {
+          "model": [
+            "KaLM-Embedding/KaLM-embedding-multilingual-mini-instruct-v2.5",
+            "6a4cfc1084cb459ebd4729b53a8656a61448c720"
+          ],
+          "mean": "0.6463346153846153846153846154"
+        },
+        {
+          "model": [
+            "Snowflake/snowflake-arctic-embed-m",
+            "cc17beacbac32366782584c8752220405a0f3f40"
+          ],
+          "mean": "0.6442484615384615384615384615"
+        },
+        {
+          "model": [
+            "BAAI/bge-base-en-v1.5",
+            "a5beb1e3e68b9ab74eb54cfd186867f64f240e1a"
+          ],
+          "mean": "0.63759"
+        },
+        {
+          "model": [
+            "BAAI/bge-small-en-v1.5",
+            "5c38ec7c405ec4b44b94cc5a9bb96e735b38267a"
+          ],
+          "mean": "0.6264623076923076923076923077"
+        },
+        {
+          "model": [
+            "MongoDB/mdbr-leaf-mt",
+            "66c47ba6d753efc208d54412b5af6c744a39a4df"
+          ],
+          "mean": "0.6215176923076923076923076923"
+        },
+        {
+          "model": [
+            "prdev/mini-gte",
+            "7fbe6f9b4cc42615e0747299f837ad7769025492"
+          ],
+          "mean": "0.6177076923076923076923076923"
+        },
+        {
+          "model": [
+            "avsolatorio/GIST-small-Embedding-v0",
+            "d6c4190f9e01b9994dc7cac99cf2f2b85cfb57bc"
+          ],
+          "mean": "0.6162723076923076923076923077"
+        },
+        {
+          "model": [
+            "intfloat/e5-large-v2",
+            "b322e09026e4ea05f42beadf4d661fb4e101d311"
+          ],
+          "mean": "0.6155392307692307692307692308"
+        },
+        {
+          "model": [
+            "Snowflake/snowflake-arctic-embed-xs",
+            "742da4f66e1823b5b4dbe6c320a1375a1fd85f9e"
+          ],
+          "mean": "0.6117215384615384615384615385"
+        },
+        {
+          "model": [
+            "intfloat/e5-base-v2",
+            "1c644c92ad3ba1efdad3f1451a637716616a20e8"
+          ],
+          "mean": "0.6100569230769230769230769231"
+        },
+        {
+          "model": [
+            "intfloat/e5-small-v2",
+            "dca8b1a9dae0d4575df2bf423a5edb485a431236"
+          ],
+          "mean": "0.6096238461538461538461538462"
+        },
+        {
+          "model": [
+            "Mihaiii/gte-micro-v4",
+            "78e1a4b348f8524c3ab2e3e3475788f5adb8c98f"
+          ],
+          "mean": "0.5214769230769230769230769231"
+        },
+        {
+          "model": [
+            "Mihaiii/Bulbasaur",
+            "6876f839e18ae36224049a41194a431953f08747"
+          ],
+          "mean": "0.5052107692307692307692307692"
+        },
+        {
+          "model": [
+            "minishlab/potion-base-32M",
+            "1e5a03f8eeb2c98b928fbbd846f22f816360919f"
+          ],
+          "mean": "0.4639076923076923076923076923"
+        },
+        {
+          "model": [
+            "mteb/baseline-bm25s-subword",
+            "0_1_0"
+          ],
+          "mean": "0.4510976923076923076923076923"
+        }
+      ],
+      "task_winners": {
+        "NanoArguAnaRetrieval": [
+          {
+            "source_path": "results/Alibaba-NLP__gte-Qwen2-7B-instruct/e26182b2122f4435e8b3ebecbf363990f409b45b/NanoArguAnaRetrieval.json",
+            "sha256": "fc12d2d6aa02a8a1c0fe5dd2c5473cd6d5528bef89871aca387b5446137d573a",
+            "dataset_revision": "63ac9f026e8f6b85dc0622f3d630ed7a1758e9ec",
+            "evaluator": "2.26.30",
+            "value": "0.72112"
+          }
+        ],
+        "NanoClimateFeverRetrieval": [
+          {
+            "source_path": "results/IEITYuan__Yuan-embedding-2.0-en/b2fd15da3bcae3473c8529593825c15068f09fce/NanoClimateFeverRetrieval.json",
+            "sha256": "21261fb523a92f026f183601b7da38509440c6a81ac14b013fd4699c997fa1d7",
+            "dataset_revision": "ccb5552bc17e87afe0f9479fb4346898213a71db",
+            "evaluator": "2.27.1",
+            "value": "0.58541"
+          }
+        ],
+        "NanoDBPediaRetrieval": [
+          {
+            "source_path": "results/nvidia__NV-Embed-v2/7604d305b621f14095a1aa23d351674c2859553a/NanoDBPediaRetrieval.json",
+            "sha256": "e94c8ecc36017c85e251b241c9516a40be8e9c54ebff7528e62e85f9a3396c50",
+            "dataset_revision": "2d088f80d7a640eac0be5c66408d68c3f782baa1",
+            "evaluator": "2.26.30",
+            "value": "0.74851"
+          }
+        ],
+        "NanoFEVERRetrieval": [
+          {
+            "source_path": "results/nvidia__NV-Embed-v2/7604d305b621f14095a1aa23d351674c2859553a/NanoFEVERRetrieval.json",
+            "sha256": "8f93043f01fb88950292b01572abc20784d3164f31c58dbce4fcf56b215363e2",
+            "dataset_revision": "a6490dfeed0f13c2a052e39c6ddaeb6086afd4a8",
+            "evaluator": "2.26.30",
+            "value": "0.97219"
+          }
+        ],
+        "NanoFiQA2018Retrieval": [
+          {
+            "source_path": "results/Qwen__Qwen3-Embedding-4B/636cd9bf47d976946cdbb2b0c3ca0cb2f8eea5ff/NanoFiQA2018Retrieval.json",
+            "sha256": "ec3b578d34fce1a7f873682759443dd33e78d562e981bc2df6a3f0ad9cb36c68",
+            "dataset_revision": "ede84da4793cd2d4e61bba0dd08fc58de90f3681",
+            "evaluator": "2.26.30",
+            "value": "0.75104"
+          }
+        ],
+        "NanoHotpotQARetrieval": [
+          {
+            "source_path": "results/nvidia__NV-Embed-v2/7604d305b621f14095a1aa23d351674c2859553a/NanoHotpotQARetrieval.json",
+            "sha256": "2b633a343420cc1c387e4d7e1e8fa5a9a6ebc73e0c40862d9adfbb45d840b6c3",
+            "dataset_revision": "a38a2615f29adba8b47a42905031aa9c137d8fae",
+            "evaluator": "2.26.30",
+            "value": "0.94667"
+          }
+        ],
+        "NanoMSMARCORetrieval": [
+          {
+            "source_path": "results/codefuse-ai__F2LLM-4B/9fe95901ed2b6b59dd7673d6e93c9d76766a1e25/NanoMSMARCORetrieval.json",
+            "sha256": "482aace8ea4d6e5dc383d795be14521a43fc3bf1f5f39cd05b1607ebfd484f0f",
+            "dataset_revision": "5a5aa0c3df65d6883d85c8f5cdc88e679633595e",
+            "evaluator": "2.27.1",
+            "value": "0.74278"
+          }
+        ],
+        "NanoNFCorpusRetrieval": [
+          {
+            "source_path": "results/nvidia__NV-Embed-v2/7604d305b621f14095a1aa23d351674c2859553a/NanoNFCorpusRetrieval.json",
+            "sha256": "4f435156e891a74b351639caef7e3f78276336cf798f74d79faa31ab8314f3da",
+            "dataset_revision": "2eec9d63140fb9af7c75ad0fdbf6350aaf20e94e",
+            "evaluator": "2.26.30",
+            "value": "0.45459"
+          }
+        ],
+        "NanoNQRetrieval": [
+          {
+            "source_path": "results/nvidia__NV-Embed-v2/7604d305b621f14095a1aa23d351674c2859553a/NanoNQRetrieval.json",
+            "sha256": "8859584fa9b500e9c302c1950046b32ad338a501c65701b1fb332db86ac11f25",
+            "dataset_revision": "e3973b405feb9e94d07fd971d690d24d7f45264a",
+            "evaluator": "2.26.30",
+            "value": "0.82785"
+          }
+        ],
+        "NanoQuoraRetrieval": [
+          {
+            "source_path": "results/codefuse-ai__F2LLM-4B/9fe95901ed2b6b59dd7673d6e93c9d76766a1e25/NanoQuoraRetrieval.json",
+            "sha256": "1a03e4f099a298b97f7ae08fc714ca71cae1c07956db85e45ec2733147724cd3",
+            "dataset_revision": "3ee153e5710da83a7f35df0cb1db4a0ad036072a",
+            "evaluator": "2.27.1",
+            "value": "0.98175"
+          }
+        ],
+        "NanoSCIDOCSRetrieval": [
+          {
+            "source_path": "results/IEITYuan__Yuan-embedding-2.0-en/b2fd15da3bcae3473c8529593825c15068f09fce/NanoSCIDOCSRetrieval.json",
+            "sha256": "a8fc241f926b32522f8462358d8fa3d21db4365bc4d3022052bb8bdeff48bc7d",
+            "dataset_revision": "cf39b8741a6f2e984d0b8f4796b2dd5bb65390f9",
+            "evaluator": "2.27.1",
+            "value": "0.68215"
+          }
+        ],
+        "NanoSciFactRetrieval": [
+          {
+            "source_path": "results/google__embeddinggemma-300m/64614b0b8b64f0c6c1e52b07e4e9a4e8fe4d2da2/NanoSciFactRetrieval.json",
+            "sha256": "ebf9d099157d05c92e802fb87b98303c1cfe91439410dfb07af67a7969a74d8d",
+            "dataset_revision": "8c5f7bbe90bb865f46c67710221afa7d9096251b",
+            "evaluator": "2.27.1",
+            "value": "0.86133"
+          }
+        ],
+        "NanoTouche2020Retrieval": [
+          {
+            "source_path": "results/mteb__baseline-bm25s-subword/0_1_0/NanoTouche2020Retrieval.json",
+            "sha256": "6f7f5da1f115e30074a635d118483694065ef03e2b15b6fe70f4d09f071b9781",
+            "dataset_revision": "ff81c0caff8b6febe1495eae9f2ca3eddad074b8",
+            "evaluator": "2.21.8",
+            "value": "0.66806"
+          }
+        ]
+      },
+      "head_to_head": {
+        "loss": 7,
+        "win": 6
+      },
+      "leave_one_task_out": {
+        "NanoArguAnaRetrieval": [
+          "Qwen/Qwen3-Embedding-8B",
+          "4e423935c619ae4df87b646a3ce949610c66241c"
+        ],
+        "NanoClimateFeverRetrieval": [
+          "nvidia/NV-Embed-v2",
+          "7604d305b621f14095a1aa23d351674c2859553a"
+        ],
+        "NanoDBPediaRetrieval": [
+          "Qwen/Qwen3-Embedding-8B",
+          "4e423935c619ae4df87b646a3ce949610c66241c"
+        ],
+        "NanoFEVERRetrieval": [
+          "Qwen/Qwen3-Embedding-8B",
+          "4e423935c619ae4df87b646a3ce949610c66241c"
+        ],
+        "NanoFiQA2018Retrieval": [
+          "Qwen/Qwen3-Embedding-8B",
+          "4e423935c619ae4df87b646a3ce949610c66241c"
+        ],
+        "NanoHotpotQARetrieval": [
+          "Alibaba-NLP/gte-Qwen2-7B-instruct",
+          "e26182b2122f4435e8b3ebecbf363990f409b45b"
+        ],
+        "NanoMSMARCORetrieval": [
+          "Qwen/Qwen3-Embedding-8B",
+          "4e423935c619ae4df87b646a3ce949610c66241c"
+        ],
+        "NanoNFCorpusRetrieval": [
+          "Qwen/Qwen3-Embedding-8B",
+          "4e423935c619ae4df87b646a3ce949610c66241c"
+        ],
+        "NanoNQRetrieval": [
+          "Qwen/Qwen3-Embedding-8B",
+          "4e423935c619ae4df87b646a3ce949610c66241c"
+        ],
+        "NanoQuoraRetrieval": [
+          "nvidia/NV-Embed-v2",
+          "7604d305b621f14095a1aa23d351674c2859553a"
+        ],
+        "NanoSCIDOCSRetrieval": [
+          "nvidia/NV-Embed-v2",
+          "7604d305b621f14095a1aa23d351674c2859553a"
+        ],
+        "NanoSciFactRetrieval": [
+          "Qwen/Qwen3-Embedding-8B",
+          "4e423935c619ae4df87b646a3ce949610c66241c"
+        ],
+        "NanoTouche2020Retrieval": [
+          "nvidia/NV-Embed-v2",
+          "7604d305b621f14095a1aa23d351674c2859553a"
+        ]
+      },
+      "same_evaluator": {
+        "version": "2.26.30",
+        "rankings": [
+          {
+            "model": [
+              "Qwen/Qwen3-Embedding-8B",
+              "4e423935c619ae4df87b646a3ce949610c66241c"
+            ],
+            "mean": "0.7159261538461538461538461538"
+          },
+          {
+            "model": [
+              "nvidia/NV-Embed-v2",
+              "7604d305b621f14095a1aa23d351674c2859553a"
+            ],
+            "mean": "0.7146184615384615384615384615"
+          },
+          {
+            "model": [
+              "Alibaba-NLP/gte-Qwen2-7B-instruct",
+              "e26182b2122f4435e8b3ebecbf363990f409b45b"
+            ],
+            "mean": "0.7139330769230769230769230769"
+          },
+          {
+            "model": [
+              "Qwen/Qwen3-Embedding-4B",
+              "636cd9bf47d976946cdbb2b0c3ca0cb2f8eea5ff"
+            ],
+            "mean": "0.7009084615384615384615384615"
+          },
+          {
+            "model": [
+              "jinaai/jina-embeddings-v5-text-small",
+              "dd76d535f5447ca3897a9c893fb1e612ead98192"
+            ],
+            "mean": "0.6715030769230769230769230769"
+          },
+          {
+            "model": [
+              "intfloat/e5-mistral-7b-instruct",
+              "07163b72af1488142a360786df853f237b1a3ca1"
+            ],
+            "mean": "0.6624753846153846153846153846"
+          },
+          {
+            "model": [
+              "BAAI/bge-large-en-v1.5",
+              "d4aa6901d3a41ba39fb536a557fa166f842b0e09"
+            ],
+            "mean": "0.6591184615384615384615384615"
+          },
+          {
+            "model": [
+              "Qwen/Qwen3-Embedding-0.6B",
+              "b22da495047858cce924d27d76261e96be6febc0"
+            ],
+            "mean": "0.6575061538461538461538461538"
+          },
+          {
+            "model": [
+              "Snowflake/snowflake-arctic-embed-l",
+              "9a9e5834d2e89cdd8bb72b64111dde496e4fe78c"
+            ],
+            "mean": "0.6535561538461538461538461538"
+          },
+          {
+            "model": [
+              "Alibaba-NLP/gte-Qwen2-1.5B-instruct",
+              "c6c1b92f4a3e1b92b326ad29dd3c8433457df8dd"
+            ],
+            "mean": "0.6502038461538461538461538462"
+          },
+          {
+            "model": [
+              "Snowflake/snowflake-arctic-embed-m",
+              "cc17beacbac32366782584c8752220405a0f3f40"
+            ],
+            "mean": "0.6442484615384615384615384615"
+          },
+          {
+            "model": [
+              "BAAI/bge-base-en-v1.5",
+              "a5beb1e3e68b9ab74eb54cfd186867f64f240e1a"
+            ],
+            "mean": "0.63759"
+          },
+          {
+            "model": [
+              "BAAI/bge-small-en-v1.5",
+              "5c38ec7c405ec4b44b94cc5a9bb96e735b38267a"
+            ],
+            "mean": "0.6264623076923076923076923077"
+          },
+          {
+            "model": [
+              "intfloat/e5-large-v2",
+              "b322e09026e4ea05f42beadf4d661fb4e101d311"
+            ],
+            "mean": "0.6155392307692307692307692308"
+          },
+          {
+            "model": [
+              "Snowflake/snowflake-arctic-embed-xs",
+              "742da4f66e1823b5b4dbe6c320a1375a1fd85f9e"
+            ],
+            "mean": "0.6117215384615384615384615385"
+          },
+          {
+            "model": [
+              "intfloat/e5-base-v2",
+              "1c644c92ad3ba1efdad3f1451a637716616a20e8"
+            ],
+            "mean": "0.6100569230769230769230769231"
+          },
+          {
+            "model": [
+              "intfloat/e5-small-v2",
+              "dca8b1a9dae0d4575df2bf423a5edb485a431236"
+            ],
+            "mean": "0.6096238461538461538461538462"
+          }
+        ]
+      }
+    },
+    "C2": {
+      "rankings": [
+        {
+          "model": [
+            "infly/inf-retriever-v1",
+            "cb70ca7c31dfa866b2eff2dad229c144d8ddfd91"
+          ],
+          "mean": "0.7204123076923076923076923077"
+        },
+        {
+          "model": [
+            "codefuse-ai/F2LLM-v2-14B",
+            "e42037a37e12999db44ce8e1a0e63c366c273f6a"
+          ],
+          "mean": "0.7028930769230769230769230769"
+        },
+        {
+          "model": [
+            "infly/inf-retriever-v1-1.5b",
+            "c9c05c2dd50707a486966ba81703021ae2094a06"
+          ],
+          "mean": "0.69703"
+        },
+        {
+          "model": [
+            "codefuse-ai/F2LLM-v2-8B",
+            "5ac7d57351026337281e8e6a23e05cce16e79415"
+          ],
+          "mean": "0.6941392307692307692307692308"
+        },
+        {
+          "model": [
+            "codefuse-ai/F2LLM-v2-4B",
+            "e04d1a04f4a0e154bf43969d3dcc596bbd92b1f8"
+          ],
+          "mean": "0.6890253846153846153846153846"
+        },
+        {
+          "model": [
+            "codefuse-ai/F2LLM-v2-1.7B",
+            "3766d46e7a68545ed6190c15330983f9b39ab718"
+          ],
+          "mean": "0.6600076923076923076923076923"
+        },
+        {
+          "model": [
+            "codefuse-ai/F2LLM-v2-0.6B",
+            "54b4e2dc74e01be7126d4cf5f016af6b21edc563"
+          ],
+          "mean": "0.6484446153846153846153846154"
+        },
+        {
+          "model": [
+            "codefuse-ai/F2LLM-v2-330M",
+            "b0e8e19bdf603b9826422852572c0d18d482c414"
+          ],
+          "mean": "0.6347992307692307692307692308"
+        },
+        {
+          "model": [
+            "hotchpotch/bekko-embedding-v1-a25m",
+            "aede922b27c1751d091b1e26c86dc82446a46cb4"
+          ],
+          "mean": "0.6179707692307692307692307692"
+        },
+        {
+          "model": [
+            "hotchpotch/bekko-embedding-v1-a8m",
+            "a8cedb6b46fad5df6f10e1c94750ff62e298fbd2"
+          ],
+          "mean": "0.6038823076923076923076923077"
+        },
+        {
+          "model": [
+            "codefuse-ai/F2LLM-v2-160M",
+            "9eb35007d12e8624e6bf3e9e35d2255b5269597f"
+          ],
+          "mean": "0.5993407692307692307692307692"
+        },
+        {
+          "model": [
+            "codefuse-ai/F2LLM-v2-80M",
+            "35baae5091e26211dbe628f1723448c146fafdf2"
+          ],
+          "mean": "0.5840923076923076923076923077"
+        },
+        {
+          "model": [
+            "intfloat/multilingual-e5-small",
+            "fd1525a9fd15316a2d503bf26ab031a61d056e98"
+          ],
+          "mean": "0.5822515384615384615384615385"
+        },
+        {
+          "model": [
+            "mteb/baseline-bm25s",
+            "0_1_10"
+          ],
+          "mean": "0.5729476923076923076923076923"
+        },
+        {
+          "model": [
+            "sentence-transformers/static-retrieval-mrl-en-v1",
+            "f60985c706f192d45d218078e49e5a8b6f15283a"
+          ],
+          "mean": "0.5030884615384615384615384615"
+        },
+        {
+          "model": [
+            "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+            "bf3bf13ab40c3157080a7ab344c831b9ad18b5eb"
+          ],
+          "mean": "0.4694361538461538461538461538"
+        },
+        {
+          "model": [
+            "sentence-transformers/static-similarity-mrl-multilingual-v1",
+            "7264ea07c5365a11d7e6d87dbb6195889a13054f"
+          ],
+          "mean": "0.4351284615384615384615384615"
+        },
+        {
+          "model": [
+            "minishlab/potion-multilingual-128M",
+            "38ebd7f10f71e67fa8db898290f92b82e9cfff2a"
+          ],
+          "mean": "0.3666569230769230769230769231"
+        }
+      ],
+      "task_winners": {
+        "NanoArguAnaRetrieval": [
+          {
+            "source_path": "results/infly__inf-retriever-v1-1.5b/c9c05c2dd50707a486966ba81703021ae2094a06/NanoArguAnaRetrieval.json",
+            "sha256": "22134b029f44e81cf8fa28b07e58491096ebdc0a5e1026b2a68318253fefde6b",
+            "dataset_revision": "8f4a982d470a32c45817738b9d29042ca55d75ad",
+            "evaluator": "1.34.7",
+            "value": "0.77389"
+          }
+        ],
+        "NanoClimateFeverRetrieval": [
+          {
+            "source_path": "results/codefuse-ai__F2LLM-v2-0.6B/54b4e2dc74e01be7126d4cf5f016af6b21edc563/NanoClimateFeverRetrieval.json",
+            "sha256": "40bd105f1d0f488a55fb415e950112540891e120b301b951dbf493304d5dae31",
+            "dataset_revision": "96741bfa30b9f56db8c9eb7d08e775ed6474f206",
+            "evaluator": "2.6.7",
+            "value": "0.48309"
+          }
+        ],
+        "NanoDBPediaRetrieval": [
+          {
+            "source_path": "results/infly__inf-retriever-v1/cb70ca7c31dfa866b2eff2dad229c144d8ddfd91/NanoDBPediaRetrieval.json",
+            "sha256": "cd022fa2ef2e9b7ef09116f845a4b81b5487b2007bc0ece834b3ec1047515ab3",
+            "dataset_revision": "438f1c25129f05db6238699b5afdc9c6b58d2096",
+            "evaluator": "1.34.0",
+            "value": "0.7345"
+          }
+        ],
+        "NanoFEVERRetrieval": [
+          {
+            "source_path": "results/infly__inf-retriever-v1/cb70ca7c31dfa866b2eff2dad229c144d8ddfd91/NanoFEVERRetrieval.json",
+            "sha256": "24bf590b75af552ab30d8af5c4f4ff5817ae3dab99e3723566f0786076d61fbe",
+            "dataset_revision": "a8bfdf1bf15181167a7e22e69cf8754bdea9b4c8",
+            "evaluator": "1.34.0",
+            "value": "0.97589"
+          }
+        ],
+        "NanoFiQA2018Retrieval": [
+          {
+            "source_path": "results/infly__inf-retriever-v1/cb70ca7c31dfa866b2eff2dad229c144d8ddfd91/NanoFiQA2018Retrieval.json",
+            "sha256": "02fe379e0cb45d373e2a39e2c5bbd69caa2bb57926f447ec9d72693f25e11d48",
+            "dataset_revision": "4163ba032953d5044a7a6244261413f609c14342",
+            "evaluator": "1.34.0",
+            "value": "0.69723"
+          }
+        ],
+        "NanoHotpotQARetrieval": [
+          {
+            "source_path": "results/infly__inf-retriever-v1/cb70ca7c31dfa866b2eff2dad229c144d8ddfd91/NanoHotpotQARetrieval.json",
+            "sha256": "f01258b7049c9464962fd8dc0a7d0badc2dd9275b1b8971e77a50c12623b5c8b",
+            "dataset_revision": "d79c0cdda980aba54842756770928035e1b61a51",
+            "evaluator": "1.34.0",
+            "value": "0.90947"
+          }
+        ],
+        "NanoMSMARCORetrieval": [
+          {
+            "source_path": "results/codefuse-ai__F2LLM-v2-14B/e42037a37e12999db44ce8e1a0e63c366c273f6a/NanoMSMARCORetrieval.json",
+            "sha256": "b58a9e0b15dd90917506dfc6eb2f9133c1beb242dd620b8059c6027568033d24",
+            "dataset_revision": "7b8ff22f2771dc65ac5b439f222eb19a1f56abda",
+            "evaluator": "2.6.7",
+            "value": "0.72748"
+          }
+        ],
+        "NanoNFCorpusRetrieval": [
+          {
+            "source_path": "results/infly__inf-retriever-v1/cb70ca7c31dfa866b2eff2dad229c144d8ddfd91/NanoNFCorpusRetrieval.json",
+            "sha256": "41748098993e4091264db1ccba7aae2ef4a643e2f64051af5937d8751f596d2f",
+            "dataset_revision": "dd542a7efb9ad2136b9e00768b60fca9038f8156",
+            "evaluator": "1.34.0",
+            "value": "0.47096"
+          }
+        ],
+        "NanoNQRetrieval": [
+          {
+            "source_path": "results/codefuse-ai__F2LLM-v2-14B/e42037a37e12999db44ce8e1a0e63c366c273f6a/NanoNQRetrieval.json",
+            "sha256": "f52f2740fff854d44d19267ccb3e3dd241ace8f66df35f8944ae2d1c8a36249d",
+            "dataset_revision": "77540146379abf95df8326a3c5bb9eb21c7146c3",
+            "evaluator": "2.6.7",
+            "value": "0.82586"
+          }
+        ],
+        "NanoQuoraRetrieval": [
+          {
+            "source_path": "results/codefuse-ai__F2LLM-v2-8B/5ac7d57351026337281e8e6a23e05cce16e79415/NanoQuoraRetrieval.json",
+            "sha256": "2761f56f7dea6cc66fee1c69cf81732b3996315fc4ce26c3416c81cdeeb10827",
+            "dataset_revision": "2ab2d73e6c862026282808b913a34f4136928545",
+            "evaluator": "2.6.7",
+            "value": "0.97739"
+          }
+        ],
+        "NanoSCIDOCSRetrieval": [
+          {
+            "source_path": "results/infly__inf-retriever-v1/cb70ca7c31dfa866b2eff2dad229c144d8ddfd91/NanoSCIDOCSRetrieval.json",
+            "sha256": "e682ad860aeea0d239c8875487d8f17e8d97a29dff9640f0656d5079872bbc7b",
+            "dataset_revision": "484eb90549fc3f0b9c42b3551e80ceb999515537",
+            "evaluator": "1.34.0",
+            "value": "0.53331"
+          }
+        ],
+        "NanoSciFactRetrieval": [
+          {
+            "source_path": "results/infly__inf-retriever-v1/cb70ca7c31dfa866b2eff2dad229c144d8ddfd91/NanoSciFactRetrieval.json",
+            "sha256": "aae22eb23de7b950dbe88314fda3334dffd97d817957e0acd04785b5b1220dd2",
+            "dataset_revision": "309f1d1ae3ae2e092444a8a0c25bed59b82318bc",
+            "evaluator": "1.34.0",
+            "value": "0.86318"
+          }
+        ],
+        "NanoTouche2020Retrieval": [
+          {
+            "source_path": "results/mteb__baseline-bm25s/0_1_10/NanoTouche2020Retrieval.json",
+            "sha256": "e9d38d9742bf855b110d032878a7cb210171f6e921a9cfdbef7f5123b36d1a15",
+            "dataset_revision": "0d2f26ed8c5ad309f95c7f9499c70a40e140fccd",
+            "evaluator": "2.10.8",
+            "value": "0.69525"
+          }
+        ]
+      },
+      "head_to_head": {
+        "win": 8,
+        "loss": 5
+      },
+      "leave_one_task_out": {
+        "NanoArguAnaRetrieval": [
+          "infly/inf-retriever-v1",
+          "cb70ca7c31dfa866b2eff2dad229c144d8ddfd91"
+        ],
+        "NanoClimateFeverRetrieval": [
+          "infly/inf-retriever-v1",
+          "cb70ca7c31dfa866b2eff2dad229c144d8ddfd91"
+        ],
+        "NanoDBPediaRetrieval": [
+          "infly/inf-retriever-v1",
+          "cb70ca7c31dfa866b2eff2dad229c144d8ddfd91"
+        ],
+        "NanoFEVERRetrieval": [
+          "infly/inf-retriever-v1",
+          "cb70ca7c31dfa866b2eff2dad229c144d8ddfd91"
+        ],
+        "NanoFiQA2018Retrieval": [
+          "infly/inf-retriever-v1",
+          "cb70ca7c31dfa866b2eff2dad229c144d8ddfd91"
+        ],
+        "NanoHotpotQARetrieval": [
+          "infly/inf-retriever-v1",
+          "cb70ca7c31dfa866b2eff2dad229c144d8ddfd91"
+        ],
+        "NanoMSMARCORetrieval": [
+          "infly/inf-retriever-v1",
+          "cb70ca7c31dfa866b2eff2dad229c144d8ddfd91"
+        ],
+        "NanoNFCorpusRetrieval": [
+          "infly/inf-retriever-v1",
+          "cb70ca7c31dfa866b2eff2dad229c144d8ddfd91"
+        ],
+        "NanoNQRetrieval": [
+          "infly/inf-retriever-v1",
+          "cb70ca7c31dfa866b2eff2dad229c144d8ddfd91"
+        ],
+        "NanoQuoraRetrieval": [
+          "infly/inf-retriever-v1",
+          "cb70ca7c31dfa866b2eff2dad229c144d8ddfd91"
+        ],
+        "NanoSCIDOCSRetrieval": [
+          "infly/inf-retriever-v1",
+          "cb70ca7c31dfa866b2eff2dad229c144d8ddfd91"
+        ],
+        "NanoSciFactRetrieval": [
+          "infly/inf-retriever-v1",
+          "cb70ca7c31dfa866b2eff2dad229c144d8ddfd91"
+        ],
+        "NanoTouche2020Retrieval": [
+          "infly/inf-retriever-v1",
+          "cb70ca7c31dfa866b2eff2dad229c144d8ddfd91"
+        ]
+      },
+      "same_evaluator": {
+        "version": "2.6.7",
+        "rankings": [
+          {
+            "model": [
+              "codefuse-ai/F2LLM-v2-14B",
+              "e42037a37e12999db44ce8e1a0e63c366c273f6a"
+            ],
+            "mean": "0.7028930769230769230769230769"
+          },
+          {
+            "model": [
+              "codefuse-ai/F2LLM-v2-8B",
+              "5ac7d57351026337281e8e6a23e05cce16e79415"
+            ],
+            "mean": "0.6941392307692307692307692308"
+          },
+          {
+            "model": [
+              "codefuse-ai/F2LLM-v2-4B",
+              "e04d1a04f4a0e154bf43969d3dcc596bbd92b1f8"
+            ],
+            "mean": "0.6890253846153846153846153846"
+          },
+          {
+            "model": [
+              "codefuse-ai/F2LLM-v2-1.7B",
+              "3766d46e7a68545ed6190c15330983f9b39ab718"
+            ],
+            "mean": "0.6600076923076923076923076923"
+          },
+          {
+            "model": [
+              "codefuse-ai/F2LLM-v2-0.6B",
+              "54b4e2dc74e01be7126d4cf5f016af6b21edc563"
+            ],
+            "mean": "0.6484446153846153846153846154"
+          },
+          {
+            "model": [
+              "codefuse-ai/F2LLM-v2-330M",
+              "b0e8e19bdf603b9826422852572c0d18d482c414"
+            ],
+            "mean": "0.6347992307692307692307692308"
+          },
+          {
+            "model": [
+              "codefuse-ai/F2LLM-v2-160M",
+              "9eb35007d12e8624e6bf3e9e35d2255b5269597f"
+            ],
+            "mean": "0.5993407692307692307692307692"
+          },
+          {
+            "model": [
+              "codefuse-ai/F2LLM-v2-80M",
+              "35baae5091e26211dbe628f1723448c146fafdf2"
+            ],
+            "mean": "0.5840923076923076923076923077"
+          }
+        ]
+      }
+    }
+  }
+}

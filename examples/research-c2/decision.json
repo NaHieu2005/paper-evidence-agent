@@ -1,0 +1,112 @@
+{
+  "cohort": "C2",
+  "model": "Qwen3-1.7B-Q4_K_M",
+  "proposal_engine": "Qwen3-1.7B-Q4_K_M via the configured endpoint",
+  "model_calls": 1,
+  "upstream_commit": "63d8ecfe00d59c6ff6fab124aa24017d84d530fd",
+  "policy": {
+    "minimum_gap": "0.005",
+    "minimum_stability": "0.8"
+  },
+  "provisional_candidate": {
+    "candidate_id": "M01",
+    "model": "infly/inf-retriever-v1",
+    "revision": "cb70ca7c31dfa866b2eff2dad229c144d8ddfd91",
+    "mean": "0.7204123076923076923076923077",
+    "gap_from_leader": "0E-28"
+  },
+  "eligibility": {
+    "model_revisions": 18,
+    "score_rows": 234,
+    "tasks": 13
+  },
+  "evaluation": {
+    "runner_up": {
+      "candidate_id": "M02",
+      "model": "codefuse-ai/F2LLM-v2-14B",
+      "revision": "e42037a37e12999db44ce8e1a0e63c366c273f6a",
+      "mean": "0.7028930769230769230769230769",
+      "gap_from_leader": "0.0175192307692307692307692308"
+    },
+    "mean_gap": "0.0175192307692307692307692308",
+    "stability_fraction": "1",
+    "leave_one_out_leaders": {
+      "NanoArguAnaRetrieval": [
+        "infly/inf-retriever-v1",
+        "cb70ca7c31dfa866b2eff2dad229c144d8ddfd91"
+      ],
+      "NanoClimateFeverRetrieval": [
+        "infly/inf-retriever-v1",
+        "cb70ca7c31dfa866b2eff2dad229c144d8ddfd91"
+      ],
+      "NanoDBPediaRetrieval": [
+        "infly/inf-retriever-v1",
+        "cb70ca7c31dfa866b2eff2dad229c144d8ddfd91"
+      ],
+      "NanoFEVERRetrieval": [
+        "infly/inf-retriever-v1",
+        "cb70ca7c31dfa866b2eff2dad229c144d8ddfd91"
+      ],
+      "NanoFiQA2018Retrieval": [
+        "infly/inf-retriever-v1",
+        "cb70ca7c31dfa866b2eff2dad229c144d8ddfd91"
+      ],
+      "NanoHotpotQARetrieval": [
+        "infly/inf-retriever-v1",
+        "cb70ca7c31dfa866b2eff2dad229c144d8ddfd91"
+      ],
+      "NanoMSMARCORetrieval": [
+        "infly/inf-retriever-v1",
+        "cb70ca7c31dfa866b2eff2dad229c144d8ddfd91"
+      ],
+      "NanoNFCorpusRetrieval": [
+        "infly/inf-retriever-v1",
+        "cb70ca7c31dfa866b2eff2dad229c144d8ddfd91"
+      ],
+      "NanoNQRetrieval": [
+        "infly/inf-retriever-v1",
+        "cb70ca7c31dfa866b2eff2dad229c144d8ddfd91"
+      ],
+      "NanoQuoraRetrieval": [
+        "infly/inf-retriever-v1",
+        "cb70ca7c31dfa866b2eff2dad229c144d8ddfd91"
+      ],
+      "NanoSCIDOCSRetrieval": [
+        "infly/inf-retriever-v1",
+        "cb70ca7c31dfa866b2eff2dad229c144d8ddfd91"
+      ],
+      "NanoSciFactRetrieval": [
+        "infly/inf-retriever-v1",
+        "cb70ca7c31dfa866b2eff2dad229c144d8ddfd91"
+      ],
+      "NanoTouche2020Retrieval": [
+        "infly/inf-retriever-v1",
+        "cb70ca7c31dfa866b2eff2dad229c144d8ddfd91"
+      ]
+    },
+    "head_to_head": {
+      "win": 8,
+      "loss": 5
+    },
+    "leader_id": "M01",
+    "shortlist_ids": [
+      "M01",
+      "M02"
+    ],
+    "gap_check_passed": true,
+    "stability_check_passed": true
+  },
+  "verified_proposal": {
+    "decision": "prioritize_one",
+    "candidate_ids": [
+      "M01"
+    ],
+    "experiment": "validate_priority"
+  },
+  "verification": {
+    "status": "verified",
+    "reason_codes": [],
+    "missing_candidate_ids": [],
+    "unexpected_candidate_ids": []
+  }
+}
