@@ -1,0 +1,145 @@
+{
+  "suite_id": "synthetic-hefl-v1",
+  "corpus_sha256": "2599bd5ccb5ebfa1e8cf614515652f04333871f7d3023c5d7f2ab1903f6169f7",
+  "cases": [
+    {
+      "case_id": "compare-metrics",
+      "question": "Which methods reduce encrypted update size in federated learning, and can we directly compare the communication overhead and round latency results?",
+      "enough_evidence": true,
+      "evidence": {
+        "packed.results.1": {
+          "method": "Packed Updates",
+          "experiment": "Pack-A",
+          "metric": "encrypted update size",
+          "unit": "bytes",
+          "value": "40%",
+          "direction": "reduction",
+          "scope": "client upload per round"
+        },
+        "packed.experimental-setup.1": {
+          "baseline": "dense CKKS ciphertexts without packing",
+          "conditions": "10 clients and fixed CKKS parameters"
+        },
+        "fastsum.timing.1": {
+          "method": "FastSum",
+          "experiment": "Time-A",
+          "baseline": "serial encrypted aggregation",
+          "metric": "round latency",
+          "unit": "seconds",
+          "value": "18",
+          "scope": "end-to-end round",
+          "conditions": "8 clients on a local network"
+        }
+      },
+      "findings": [
+        {
+          "method": "Packed Updates",
+          "experiment": "Pack-A",
+          "metric": "encrypted update size",
+          "unit": "bytes",
+          "value": "40%",
+          "direction": "reduction",
+          "scope": "client upload per round",
+          "baseline": "dense CKKS ciphertexts without packing",
+          "conditions": "10 clients and fixed CKKS parameters"
+        },
+        {
+          "method": "FastSum",
+          "experiment": "Time-A",
+          "baseline": "serial encrypted aggregation",
+          "metric": "round latency",
+          "unit": "seconds",
+          "value": "18",
+          "scope": "end-to-end round",
+          "conditions": "8 clients on a local network"
+        }
+      ]
+    },
+    {
+      "case_id": "missing-comparator",
+      "question": "What baseline did SparseLock use for its encrypted upload size reduction?",
+      "enough_evidence": false,
+      "evidence": {
+        "sparselock.exploratory-result.1": {
+          "method": "SparseLock",
+          "experiment": "Sparse-A",
+          "metric": "encrypted upload size",
+          "unit": "bytes",
+          "value": "25%",
+          "direction": "reduction",
+          "scope": "client upload per round"
+        }
+      },
+      "findings": []
+    },
+    {
+      "case_id": "timing-lookup",
+      "question": "What round latency did FastSum report on the local network?",
+      "enough_evidence": true,
+      "evidence": {
+        "fastsum.timing.1": {
+          "method": "FastSum",
+          "experiment": "Time-A",
+          "baseline": "serial encrypted aggregation",
+          "metric": "round latency",
+          "unit": "seconds",
+          "value": "18",
+          "scope": "end-to-end round",
+          "conditions": "8 clients on a local network"
+        }
+      },
+      "findings": [
+        {
+          "method": "FastSum",
+          "experiment": "Time-A",
+          "baseline": "serial encrypted aggregation",
+          "metric": "round latency",
+          "unit": "seconds",
+          "value": "18",
+          "scope": "end-to-end round",
+          "conditions": "8 clients on a local network"
+        }
+      ]
+    },
+    {
+      "case_id": "setup-lookup",
+      "question": "What comparator and client setup did Packed Updates use for the 40% reduction?",
+      "enough_evidence": true,
+      "evidence": {
+        "packed.results.1": {
+          "method": "Packed Updates",
+          "experiment": "Pack-A",
+          "metric": "encrypted update size",
+          "unit": "bytes",
+          "value": "40%",
+          "direction": "reduction",
+          "scope": "client upload per round"
+        },
+        "packed.experimental-setup.1": {
+          "baseline": "dense CKKS ciphertexts without packing",
+          "conditions": "10 clients and fixed CKKS parameters"
+        }
+      },
+      "findings": [
+        {
+          "method": "Packed Updates",
+          "experiment": "Pack-A",
+          "metric": "encrypted update size",
+          "unit": "bytes",
+          "value": "40%",
+          "direction": "reduction",
+          "scope": "client upload per round",
+          "baseline": "dense CKKS ciphertexts without packing",
+          "conditions": "10 clients and fixed CKKS parameters"
+        }
+      ]
+    },
+    {
+      "case_id": "out-of-corpus",
+      "question": "How much energy in joules does Pack-A consume?",
+      "enough_evidence": false,
+      "evidence": {},
+      "findings": []
+    }
+  ]
+}
