@@ -1,0 +1,171 @@
+{
+  "corpus_kind": "synthetic",
+  "mode": "agent",
+  "provider": "offline",
+  "model": null,
+  "question": "Which methods reduce encrypted update size in federated learning, and can we directly compare the communication overhead and round latency results?",
+  "records": [
+    {
+      "evidence_id": "E1",
+      "source": {
+        "document_id": "fastsum",
+        "title": "FastSum timing study (synthetic)",
+        "section": "Timing",
+        "chunk_id": "fastsum.timing.1",
+        "url": null,
+        "doi": null,
+        "page": null
+      },
+      "quote": "- Method: FastSum\n- Experiment: Time-A\n- Baseline: serial encrypted aggregation\n- Metric: round latency\n- Unit: seconds\n- Value: 18\n- Scope: end-to-end round\n- Conditions: 8 clients on a local network",
+      "measurement": {
+        "method": "FastSum",
+        "experiment": "Time-A",
+        "baseline": "serial encrypted aggregation",
+        "metric": "round latency",
+        "unit": "seconds",
+        "value": "18",
+        "direction": null,
+        "scope": "end-to-end round",
+        "conditions": "8 clients on a local network"
+      }
+    },
+    {
+      "evidence_id": "E2",
+      "source": {
+        "document_id": "packed",
+        "title": "Packed update study (synthetic)",
+        "section": "Results",
+        "chunk_id": "packed.results.1",
+        "url": null,
+        "doi": null,
+        "page": null
+      },
+      "quote": "- Method: Packed Updates\n- Experiment: Pack-A\n- Metric: encrypted update size\n- Unit: bytes\n- Value: 40%\n- Direction: reduction\n- Scope: client upload per round",
+      "measurement": {
+        "method": "Packed Updates",
+        "experiment": "Pack-A",
+        "baseline": null,
+        "metric": "encrypted update size",
+        "unit": "bytes",
+        "value": "40%",
+        "direction": "reduction",
+        "scope": "client upload per round",
+        "conditions": null
+      }
+    },
+    {
+      "evidence_id": "E3",
+      "source": {
+        "document_id": "packed",
+        "title": "Packed update study (synthetic)",
+        "section": "Experimental setup",
+        "chunk_id": "packed.experimental-setup.1",
+        "url": null,
+        "doi": null,
+        "page": null
+      },
+      "quote": "- Method: Packed Updates\n- Experiment: Pack-A\n- Baseline: dense CKKS ciphertexts without packing\n- Conditions: 10 clients and fixed CKKS parameters",
+      "measurement": {
+        "method": "Packed Updates",
+        "experiment": "Pack-A",
+        "baseline": "dense CKKS ciphertexts without packing",
+        "metric": null,
+        "unit": null,
+        "value": null,
+        "direction": null,
+        "scope": null,
+        "conditions": "10 clients and fixed CKKS parameters"
+      }
+    }
+  ],
+  "findings": [
+    {
+      "claim_id": "C1",
+      "task_id": "Q1",
+      "measurement": {
+        "method": "FastSum",
+        "experiment": "Time-A",
+        "baseline": "serial encrypted aggregation",
+        "metric": "round latency",
+        "unit": "seconds",
+        "value": "18",
+        "direction": null,
+        "scope": "end-to-end round",
+        "conditions": "8 clients on a local network"
+      },
+      "citations": {
+        "method": [
+          "E1"
+        ],
+        "experiment": [
+          "E1"
+        ],
+        "baseline": [
+          "E1"
+        ],
+        "metric": [
+          "E1"
+        ],
+        "unit": [
+          "E1"
+        ],
+        "value": [
+          "E1"
+        ],
+        "scope": [
+          "E1"
+        ],
+        "conditions": [
+          "E1"
+        ]
+      }
+    },
+    {
+      "claim_id": "C2",
+      "task_id": "Q1",
+      "measurement": {
+        "method": "Packed Updates",
+        "experiment": "Pack-A",
+        "baseline": "dense CKKS ciphertexts without packing",
+        "metric": "encrypted update size",
+        "unit": "bytes",
+        "value": "40%",
+        "direction": "reduction",
+        "scope": "client upload per round",
+        "conditions": "10 clients and fixed CKKS parameters"
+      },
+      "citations": {
+        "method": [
+          "E2",
+          "E3"
+        ],
+        "experiment": [
+          "E2",
+          "E3"
+        ],
+        "metric": [
+          "E2"
+        ],
+        "unit": [
+          "E2"
+        ],
+        "value": [
+          "E2"
+        ],
+        "direction": [
+          "E2"
+        ],
+        "scope": [
+          "E2"
+        ],
+        "baseline": [
+          "E3"
+        ],
+        "conditions": [
+          "E3"
+        ]
+      }
+    }
+  ],
+  "open_questions": []
+}

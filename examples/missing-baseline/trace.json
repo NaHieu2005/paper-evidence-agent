@@ -1,0 +1,372 @@
+{
+  "corpus_kind": "synthetic",
+  "mode": "agent",
+  "provider": "offline",
+  "model": null,
+  "question": "What baseline did SparseLock use for its encrypted upload size reduction?",
+  "limits": {
+    "searches": 8,
+    "reads": 3,
+    "records": 24,
+    "reviews": 2,
+    "model_calls": 40
+  },
+  "counts": {
+    "search_sections": 2,
+    "read_section": 3,
+    "record_evidence": 1,
+    "model_calls": 11,
+    "review_rounds": 1,
+    "elapsed_ms": 2.433,
+    "source_words_read": 99,
+    "usage": {
+      "prompt_tokens": null,
+      "prompt_tokens_calls": 0,
+      "completion_tokens": null,
+      "completion_tokens_calls": 0,
+      "total_tokens": null,
+      "total_tokens_calls": 0
+    }
+  },
+  "stop_reason": "no_new_evidence",
+  "events": [
+    {
+      "sequence": 1,
+      "role": "planner",
+      "action": "enter",
+      "round": 0,
+      "status": "ok",
+      "source_ids": [],
+      "evidence_ids": [],
+      "missing_fields": []
+    },
+    {
+      "sequence": 2,
+      "role": "planner",
+      "action": "provider_call",
+      "round": 0,
+      "status": "ok",
+      "source_ids": [],
+      "evidence_ids": [],
+      "missing_fields": []
+    },
+    {
+      "sequence": 3,
+      "role": "researcher",
+      "action": "enter",
+      "round": 0,
+      "status": "ok",
+      "source_ids": [],
+      "evidence_ids": [],
+      "missing_fields": []
+    },
+    {
+      "sequence": 4,
+      "role": "researcher",
+      "action": "provider_call",
+      "round": 0,
+      "status": "ok",
+      "source_ids": [],
+      "evidence_ids": [],
+      "missing_fields": []
+    },
+    {
+      "sequence": 5,
+      "role": "researcher",
+      "action": "search_sections",
+      "round": 0,
+      "status": "ok",
+      "query": "SparseLock measurement result",
+      "source_ids": [
+        "sparselock.exploratory-result.1",
+        "sparselock.pilot-notes.1"
+      ],
+      "evidence_ids": [],
+      "missing_fields": []
+    },
+    {
+      "sequence": 6,
+      "role": "researcher",
+      "action": "provider_call",
+      "round": 0,
+      "status": "ok",
+      "source_ids": [],
+      "evidence_ids": [],
+      "missing_fields": []
+    },
+    {
+      "sequence": 7,
+      "role": "researcher",
+      "action": "read_section",
+      "round": 0,
+      "status": "ok",
+      "source_ids": [
+        "sparselock.exploratory-result.1"
+      ],
+      "evidence_ids": [],
+      "missing_fields": []
+    },
+    {
+      "sequence": 8,
+      "role": "researcher",
+      "action": "provider_call",
+      "round": 0,
+      "status": "ok",
+      "source_ids": [],
+      "evidence_ids": [],
+      "missing_fields": []
+    },
+    {
+      "sequence": 9,
+      "role": "researcher",
+      "action": "record_evidence",
+      "round": 0,
+      "status": "ok",
+      "source_ids": [
+        "sparselock.exploratory-result.1"
+      ],
+      "evidence_ids": [
+        "E1"
+      ],
+      "missing_fields": []
+    },
+    {
+      "sequence": 10,
+      "role": "researcher",
+      "action": "provider_call",
+      "round": 0,
+      "status": "ok",
+      "source_ids": [],
+      "evidence_ids": [],
+      "missing_fields": []
+    },
+    {
+      "sequence": 11,
+      "role": "researcher",
+      "action": "read_section",
+      "round": 0,
+      "status": "ok",
+      "source_ids": [
+        "sparselock.pilot-notes.1"
+      ],
+      "evidence_ids": [],
+      "missing_fields": []
+    },
+    {
+      "sequence": 12,
+      "role": "researcher",
+      "action": "provider_call",
+      "round": 0,
+      "status": "ok",
+      "source_ids": [],
+      "evidence_ids": [],
+      "missing_fields": []
+    },
+    {
+      "sequence": 13,
+      "role": "researcher",
+      "action": "finish",
+      "round": 0,
+      "status": "ok",
+      "reason_code": "research_finished",
+      "source_ids": [],
+      "evidence_ids": [],
+      "missing_fields": []
+    },
+    {
+      "sequence": 14,
+      "role": "writer",
+      "action": "enter",
+      "round": 0,
+      "status": "ok",
+      "source_ids": [],
+      "evidence_ids": [],
+      "missing_fields": []
+    },
+    {
+      "sequence": 15,
+      "role": "writer",
+      "action": "provider_call",
+      "round": 0,
+      "status": "ok",
+      "source_ids": [],
+      "evidence_ids": [],
+      "missing_fields": []
+    },
+    {
+      "sequence": 16,
+      "role": "verifier",
+      "action": "enter",
+      "round": 0,
+      "status": "ok",
+      "source_ids": [],
+      "evidence_ids": [],
+      "missing_fields": []
+    },
+    {
+      "sequence": 17,
+      "role": "verifier",
+      "action": "check_claim",
+      "round": 0,
+      "status": "denied",
+      "reason_code": "missing_fields",
+      "source_ids": [
+        "sparselock.exploratory-result.1"
+      ],
+      "evidence_ids": [
+        "E1"
+      ],
+      "missing_fields": [
+        "baseline"
+      ]
+    },
+    {
+      "sequence": 18,
+      "role": "workflow",
+      "action": "route_to_researcher",
+      "round": 1,
+      "status": "ok",
+      "reason_code": "evidence_requested",
+      "source_ids": [],
+      "evidence_ids": [],
+      "missing_fields": [
+        "baseline"
+      ]
+    },
+    {
+      "sequence": 19,
+      "role": "researcher",
+      "action": "enter",
+      "round": 1,
+      "status": "ok",
+      "source_ids": [],
+      "evidence_ids": [],
+      "missing_fields": []
+    },
+    {
+      "sequence": 20,
+      "role": "researcher",
+      "action": "provider_call",
+      "round": 1,
+      "status": "ok",
+      "source_ids": [],
+      "evidence_ids": [],
+      "missing_fields": []
+    },
+    {
+      "sequence": 21,
+      "role": "researcher",
+      "action": "search_sections",
+      "round": 1,
+      "status": "ok",
+      "query": "SparseLock baseline experimental setup",
+      "source_ids": [
+        "sparselock.pilot-notes.1",
+        "packed.experimental-setup.1"
+      ],
+      "evidence_ids": [],
+      "missing_fields": []
+    },
+    {
+      "sequence": 22,
+      "role": "researcher",
+      "action": "provider_call",
+      "round": 1,
+      "status": "ok",
+      "source_ids": [],
+      "evidence_ids": [],
+      "missing_fields": []
+    },
+    {
+      "sequence": 23,
+      "role": "researcher",
+      "action": "read_section",
+      "round": 1,
+      "status": "ok",
+      "source_ids": [
+        "packed.experimental-setup.1"
+      ],
+      "evidence_ids": [],
+      "missing_fields": []
+    },
+    {
+      "sequence": 24,
+      "role": "researcher",
+      "action": "provider_call",
+      "round": 1,
+      "status": "ok",
+      "source_ids": [],
+      "evidence_ids": [],
+      "missing_fields": []
+    },
+    {
+      "sequence": 25,
+      "role": "researcher",
+      "action": "finish",
+      "round": 1,
+      "status": "ok",
+      "reason_code": "research_finished",
+      "source_ids": [],
+      "evidence_ids": [],
+      "missing_fields": []
+    },
+    {
+      "sequence": 26,
+      "role": "writer",
+      "action": "enter",
+      "round": 1,
+      "status": "ok",
+      "source_ids": [],
+      "evidence_ids": [],
+      "missing_fields": []
+    },
+    {
+      "sequence": 27,
+      "role": "writer",
+      "action": "provider_call",
+      "round": 1,
+      "status": "ok",
+      "source_ids": [],
+      "evidence_ids": [],
+      "missing_fields": []
+    },
+    {
+      "sequence": 28,
+      "role": "verifier",
+      "action": "enter",
+      "round": 1,
+      "status": "ok",
+      "source_ids": [],
+      "evidence_ids": [],
+      "missing_fields": []
+    },
+    {
+      "sequence": 29,
+      "role": "verifier",
+      "action": "check_claim",
+      "round": 1,
+      "status": "denied",
+      "reason_code": "missing_fields",
+      "source_ids": [
+        "sparselock.exploratory-result.1"
+      ],
+      "evidence_ids": [
+        "E1"
+      ],
+      "missing_fields": [
+        "baseline"
+      ]
+    },
+    {
+      "sequence": 30,
+      "role": "workflow",
+      "action": "stop",
+      "round": 1,
+      "status": "ok",
+      "reason_code": "no_new_evidence",
+      "source_ids": [],
+      "evidence_ids": [],
+      "missing_fields": []
+    }
+  ]
+}

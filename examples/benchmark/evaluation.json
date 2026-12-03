@@ -1,0 +1,1145 @@
+{
+  "suite_id": "synthetic-hefl-v1",
+  "suite_sha256": "2288e4dcaf0b87d47f96c9863eb93a5773831122234411672b48c60c05ab0f08",
+  "corpus_sha256": "2599bd5ccb5ebfa1e8cf614515652f04333871f7d3023c5d7f2ab1903f6169f7",
+  "corpus_kind": "synthetic",
+  "provider": "offline",
+  "model": null,
+  "limits": {
+    "searches": 8,
+    "reads": 3,
+    "records": 24,
+    "reviews": 2,
+    "model_calls": 40
+  },
+  "cases": [
+    {
+      "case_id": "compare-metrics",
+      "question": "Which methods reduce encrypted update size in federated learning, and can we directly compare the communication overhead and round latency results?",
+      "enough_evidence": true,
+      "evidence": {
+        "packed.results.1": {
+          "method": "Packed Updates",
+          "experiment": "Pack-A",
+          "baseline": null,
+          "metric": "encrypted update size",
+          "unit": "bytes",
+          "value": "40%",
+          "direction": "reduction",
+          "scope": "client upload per round",
+          "conditions": null
+        },
+        "packed.experimental-setup.1": {
+          "method": null,
+          "experiment": null,
+          "baseline": "dense CKKS ciphertexts without packing",
+          "metric": null,
+          "unit": null,
+          "value": null,
+          "direction": null,
+          "scope": null,
+          "conditions": "10 clients and fixed CKKS parameters"
+        },
+        "fastsum.timing.1": {
+          "method": "FastSum",
+          "experiment": "Time-A",
+          "baseline": "serial encrypted aggregation",
+          "metric": "round latency",
+          "unit": "seconds",
+          "value": "18",
+          "direction": null,
+          "scope": "end-to-end round",
+          "conditions": "8 clients on a local network"
+        }
+      },
+      "findings": [
+        {
+          "method": "Packed Updates",
+          "experiment": "Pack-A",
+          "baseline": "dense CKKS ciphertexts without packing",
+          "metric": "encrypted update size",
+          "unit": "bytes",
+          "value": "40%",
+          "direction": "reduction",
+          "scope": "client upload per round",
+          "conditions": "10 clients and fixed CKKS parameters"
+        },
+        {
+          "method": "FastSum",
+          "experiment": "Time-A",
+          "baseline": "serial encrypted aggregation",
+          "metric": "round latency",
+          "unit": "seconds",
+          "value": "18",
+          "direction": null,
+          "scope": "end-to-end round",
+          "conditions": "8 clients on a local network"
+        }
+      ],
+      "runs": {
+        "rag": {
+          "source_coverage": {
+            "read": 2,
+            "collected": 2,
+            "published": 1,
+            "total": 3
+          },
+          "field_coverage": {
+            "collected": 15,
+            "published": 8,
+            "total": 17
+          },
+          "draft_citations": {
+            "invalid": 0,
+            "total": 15,
+            "uncited_fields": 0
+          },
+          "attempted_quotes": {
+            "invalid": 0,
+            "total": 2
+          },
+          "published_findings": {
+            "unsupported": 0,
+            "total": 1,
+            "unsupported_measurements": [],
+            "gold_found": 1,
+            "gold_total": 2
+          },
+          "abstained": false,
+          "sufficiency_correct": true,
+          "chunks_read": [
+            "glossary.measurement-glossary.1",
+            "packed.results.1",
+            "fastsum.timing.1"
+          ],
+          "published_sources": [
+            "fastsum.timing.1"
+          ],
+          "stop_reason": "one_pass_complete",
+          "resources": {
+            "search_sections": 1,
+            "read_section": 3,
+            "record_evidence": 2,
+            "model_calls": 1,
+            "review_rounds": 0,
+            "elapsed_ms": 2.356,
+            "source_words_read": 142,
+            "usage": {
+              "prompt_tokens": null,
+              "prompt_tokens_calls": 0,
+              "completion_tokens": null,
+              "completion_tokens_calls": 0,
+              "total_tokens": null,
+              "total_tokens_calls": 0
+            }
+          }
+        },
+        "no-feedback": {
+          "source_coverage": {
+            "read": 2,
+            "collected": 2,
+            "published": 1,
+            "total": 3
+          },
+          "field_coverage": {
+            "collected": 15,
+            "published": 8,
+            "total": 17
+          },
+          "draft_citations": {
+            "invalid": 0,
+            "total": 15,
+            "uncited_fields": 0
+          },
+          "attempted_quotes": {
+            "invalid": 0,
+            "total": 2
+          },
+          "published_findings": {
+            "unsupported": 0,
+            "total": 1,
+            "unsupported_measurements": [],
+            "gold_found": 1,
+            "gold_total": 2
+          },
+          "abstained": false,
+          "sufficiency_correct": true,
+          "chunks_read": [
+            "fastsum.timing.1",
+            "packed.results.1"
+          ],
+          "published_sources": [
+            "fastsum.timing.1"
+          ],
+          "stop_reason": "feedback_disabled",
+          "resources": {
+            "search_sections": 1,
+            "read_section": 2,
+            "record_evidence": 2,
+            "model_calls": 8,
+            "review_rounds": 0,
+            "elapsed_ms": 1.446,
+            "source_words_read": 95,
+            "usage": {
+              "prompt_tokens": null,
+              "prompt_tokens_calls": 0,
+              "completion_tokens": null,
+              "completion_tokens_calls": 0,
+              "total_tokens": null,
+              "total_tokens_calls": 0
+            }
+          }
+        },
+        "agent": {
+          "source_coverage": {
+            "read": 3,
+            "collected": 3,
+            "published": 3,
+            "total": 3
+          },
+          "field_coverage": {
+            "collected": 17,
+            "published": 17,
+            "total": 17
+          },
+          "draft_citations": {
+            "invalid": 0,
+            "total": 19,
+            "uncited_fields": 0
+          },
+          "attempted_quotes": {
+            "invalid": 0,
+            "total": 3
+          },
+          "published_findings": {
+            "unsupported": 0,
+            "total": 2,
+            "unsupported_measurements": [],
+            "gold_found": 2,
+            "gold_total": 2
+          },
+          "abstained": false,
+          "sufficiency_correct": true,
+          "chunks_read": [
+            "fastsum.timing.1",
+            "packed.results.1",
+            "packed.experimental-setup.1"
+          ],
+          "published_sources": [
+            "fastsum.timing.1",
+            "packed.experimental-setup.1",
+            "packed.results.1"
+          ],
+          "stop_reason": "resolved",
+          "resources": {
+            "search_sections": 2,
+            "read_section": 3,
+            "record_evidence": 3,
+            "model_calls": 13,
+            "review_rounds": 1,
+            "elapsed_ms": 2.687,
+            "source_words_read": 126,
+            "usage": {
+              "prompt_tokens": null,
+              "prompt_tokens_calls": 0,
+              "completion_tokens": null,
+              "completion_tokens_calls": 0,
+              "total_tokens": null,
+              "total_tokens_calls": 0
+            }
+          }
+        }
+      }
+    },
+    {
+      "case_id": "missing-comparator",
+      "question": "What baseline did SparseLock use for its encrypted upload size reduction?",
+      "enough_evidence": false,
+      "evidence": {
+        "sparselock.exploratory-result.1": {
+          "method": "SparseLock",
+          "experiment": "Sparse-A",
+          "baseline": null,
+          "metric": "encrypted upload size",
+          "unit": "bytes",
+          "value": "25%",
+          "direction": "reduction",
+          "scope": "client upload per round",
+          "conditions": null
+        }
+      },
+      "findings": [],
+      "runs": {
+        "rag": {
+          "source_coverage": {
+            "read": 1,
+            "collected": 1,
+            "published": 0,
+            "total": 1
+          },
+          "field_coverage": {
+            "collected": 7,
+            "published": 0,
+            "total": 7
+          },
+          "draft_citations": {
+            "invalid": 0,
+            "total": 7,
+            "uncited_fields": 0
+          },
+          "attempted_quotes": {
+            "invalid": 0,
+            "total": 1
+          },
+          "published_findings": {
+            "unsupported": 0,
+            "total": 0,
+            "unsupported_measurements": [],
+            "gold_found": 0,
+            "gold_total": 0
+          },
+          "abstained": true,
+          "sufficiency_correct": true,
+          "chunks_read": [
+            "sparselock.exploratory-result.1",
+            "packed.results.1",
+            "sparselock.pilot-notes.1"
+          ],
+          "published_sources": [],
+          "stop_reason": "one_pass_complete",
+          "resources": {
+            "search_sections": 1,
+            "read_section": 3,
+            "record_evidence": 1,
+            "model_calls": 1,
+            "review_rounds": 0,
+            "elapsed_ms": 0.723,
+            "source_words_read": 115,
+            "usage": {
+              "prompt_tokens": null,
+              "prompt_tokens_calls": 0,
+              "completion_tokens": null,
+              "completion_tokens_calls": 0,
+              "total_tokens": null,
+              "total_tokens_calls": 0
+            }
+          }
+        },
+        "no-feedback": {
+          "source_coverage": {
+            "read": 1,
+            "collected": 1,
+            "published": 0,
+            "total": 1
+          },
+          "field_coverage": {
+            "collected": 7,
+            "published": 0,
+            "total": 7
+          },
+          "draft_citations": {
+            "invalid": 0,
+            "total": 7,
+            "uncited_fields": 0
+          },
+          "attempted_quotes": {
+            "invalid": 0,
+            "total": 1
+          },
+          "published_findings": {
+            "unsupported": 0,
+            "total": 0,
+            "unsupported_measurements": [],
+            "gold_found": 0,
+            "gold_total": 0
+          },
+          "abstained": true,
+          "sufficiency_correct": true,
+          "chunks_read": [
+            "sparselock.exploratory-result.1",
+            "sparselock.pilot-notes.1"
+          ],
+          "published_sources": [],
+          "stop_reason": "feedback_disabled",
+          "resources": {
+            "search_sections": 1,
+            "read_section": 2,
+            "record_evidence": 1,
+            "model_calls": 7,
+            "review_rounds": 0,
+            "elapsed_ms": 0.647,
+            "source_words_read": 68,
+            "usage": {
+              "prompt_tokens": null,
+              "prompt_tokens_calls": 0,
+              "completion_tokens": null,
+              "completion_tokens_calls": 0,
+              "total_tokens": null,
+              "total_tokens_calls": 0
+            }
+          }
+        },
+        "agent": {
+          "source_coverage": {
+            "read": 1,
+            "collected": 1,
+            "published": 0,
+            "total": 1
+          },
+          "field_coverage": {
+            "collected": 7,
+            "published": 0,
+            "total": 7
+          },
+          "draft_citations": {
+            "invalid": 0,
+            "total": 7,
+            "uncited_fields": 0
+          },
+          "attempted_quotes": {
+            "invalid": 0,
+            "total": 1
+          },
+          "published_findings": {
+            "unsupported": 0,
+            "total": 0,
+            "unsupported_measurements": [],
+            "gold_found": 0,
+            "gold_total": 0
+          },
+          "abstained": true,
+          "sufficiency_correct": true,
+          "chunks_read": [
+            "sparselock.exploratory-result.1",
+            "sparselock.pilot-notes.1",
+            "packed.experimental-setup.1"
+          ],
+          "published_sources": [],
+          "stop_reason": "no_new_evidence",
+          "resources": {
+            "search_sections": 2,
+            "read_section": 3,
+            "record_evidence": 1,
+            "model_calls": 11,
+            "review_rounds": 1,
+            "elapsed_ms": 1.145,
+            "source_words_read": 99,
+            "usage": {
+              "prompt_tokens": null,
+              "prompt_tokens_calls": 0,
+              "completion_tokens": null,
+              "completion_tokens_calls": 0,
+              "total_tokens": null,
+              "total_tokens_calls": 0
+            }
+          }
+        }
+      }
+    },
+    {
+      "case_id": "timing-lookup",
+      "question": "What round latency did FastSum report on the local network?",
+      "enough_evidence": true,
+      "evidence": {
+        "fastsum.timing.1": {
+          "method": "FastSum",
+          "experiment": "Time-A",
+          "baseline": "serial encrypted aggregation",
+          "metric": "round latency",
+          "unit": "seconds",
+          "value": "18",
+          "direction": null,
+          "scope": "end-to-end round",
+          "conditions": "8 clients on a local network"
+        }
+      },
+      "findings": [
+        {
+          "method": "FastSum",
+          "experiment": "Time-A",
+          "baseline": "serial encrypted aggregation",
+          "metric": "round latency",
+          "unit": "seconds",
+          "value": "18",
+          "direction": null,
+          "scope": "end-to-end round",
+          "conditions": "8 clients on a local network"
+        }
+      ],
+      "runs": {
+        "rag": {
+          "source_coverage": {
+            "read": 1,
+            "collected": 1,
+            "published": 1,
+            "total": 1
+          },
+          "field_coverage": {
+            "collected": 8,
+            "published": 8,
+            "total": 8
+          },
+          "draft_citations": {
+            "invalid": 0,
+            "total": 8,
+            "uncited_fields": 0
+          },
+          "attempted_quotes": {
+            "invalid": 0,
+            "total": 1
+          },
+          "published_findings": {
+            "unsupported": 0,
+            "total": 1,
+            "unsupported_measurements": [],
+            "gold_found": 1,
+            "gold_total": 1
+          },
+          "abstained": false,
+          "sufficiency_correct": true,
+          "chunks_read": [
+            "fastsum.timing.1",
+            "sparselock.exploratory-result.1",
+            "packed.results.1"
+          ],
+          "published_sources": [
+            "fastsum.timing.1"
+          ],
+          "stop_reason": "one_pass_complete",
+          "resources": {
+            "search_sections": 1,
+            "read_section": 3,
+            "record_evidence": 1,
+            "model_calls": 1,
+            "review_rounds": 0,
+            "elapsed_ms": 0.647,
+            "source_words_read": 134,
+            "usage": {
+              "prompt_tokens": null,
+              "prompt_tokens_calls": 0,
+              "completion_tokens": null,
+              "completion_tokens_calls": 0,
+              "total_tokens": null,
+              "total_tokens_calls": 0
+            }
+          }
+        },
+        "no-feedback": {
+          "source_coverage": {
+            "read": 1,
+            "collected": 1,
+            "published": 1,
+            "total": 1
+          },
+          "field_coverage": {
+            "collected": 8,
+            "published": 8,
+            "total": 8
+          },
+          "draft_citations": {
+            "invalid": 0,
+            "total": 8,
+            "uncited_fields": 0
+          },
+          "attempted_quotes": {
+            "invalid": 0,
+            "total": 1
+          },
+          "published_findings": {
+            "unsupported": 0,
+            "total": 1,
+            "unsupported_measurements": [],
+            "gold_found": 1,
+            "gold_total": 1
+          },
+          "abstained": false,
+          "sufficiency_correct": true,
+          "chunks_read": [
+            "fastsum.timing.1",
+            "glossary.measurement-glossary.1"
+          ],
+          "published_sources": [
+            "fastsum.timing.1"
+          ],
+          "stop_reason": "resolved",
+          "resources": {
+            "search_sections": 1,
+            "read_section": 2,
+            "record_evidence": 1,
+            "model_calls": 7,
+            "review_rounds": 0,
+            "elapsed_ms": 0.756,
+            "source_words_read": 95,
+            "usage": {
+              "prompt_tokens": null,
+              "prompt_tokens_calls": 0,
+              "completion_tokens": null,
+              "completion_tokens_calls": 0,
+              "total_tokens": null,
+              "total_tokens_calls": 0
+            }
+          }
+        },
+        "agent": {
+          "source_coverage": {
+            "read": 1,
+            "collected": 1,
+            "published": 1,
+            "total": 1
+          },
+          "field_coverage": {
+            "collected": 8,
+            "published": 8,
+            "total": 8
+          },
+          "draft_citations": {
+            "invalid": 0,
+            "total": 8,
+            "uncited_fields": 0
+          },
+          "attempted_quotes": {
+            "invalid": 0,
+            "total": 1
+          },
+          "published_findings": {
+            "unsupported": 0,
+            "total": 1,
+            "unsupported_measurements": [],
+            "gold_found": 1,
+            "gold_total": 1
+          },
+          "abstained": false,
+          "sufficiency_correct": true,
+          "chunks_read": [
+            "fastsum.timing.1",
+            "glossary.measurement-glossary.1"
+          ],
+          "published_sources": [
+            "fastsum.timing.1"
+          ],
+          "stop_reason": "resolved",
+          "resources": {
+            "search_sections": 1,
+            "read_section": 2,
+            "record_evidence": 1,
+            "model_calls": 7,
+            "review_rounds": 0,
+            "elapsed_ms": 0.712,
+            "source_words_read": 95,
+            "usage": {
+              "prompt_tokens": null,
+              "prompt_tokens_calls": 0,
+              "completion_tokens": null,
+              "completion_tokens_calls": 0,
+              "total_tokens": null,
+              "total_tokens_calls": 0
+            }
+          }
+        }
+      }
+    },
+    {
+      "case_id": "setup-lookup",
+      "question": "What comparator and client setup did Packed Updates use for the 40% reduction?",
+      "enough_evidence": true,
+      "evidence": {
+        "packed.results.1": {
+          "method": "Packed Updates",
+          "experiment": "Pack-A",
+          "baseline": null,
+          "metric": "encrypted update size",
+          "unit": "bytes",
+          "value": "40%",
+          "direction": "reduction",
+          "scope": "client upload per round",
+          "conditions": null
+        },
+        "packed.experimental-setup.1": {
+          "method": null,
+          "experiment": null,
+          "baseline": "dense CKKS ciphertexts without packing",
+          "metric": null,
+          "unit": null,
+          "value": null,
+          "direction": null,
+          "scope": null,
+          "conditions": "10 clients and fixed CKKS parameters"
+        }
+      },
+      "findings": [
+        {
+          "method": "Packed Updates",
+          "experiment": "Pack-A",
+          "baseline": "dense CKKS ciphertexts without packing",
+          "metric": "encrypted update size",
+          "unit": "bytes",
+          "value": "40%",
+          "direction": "reduction",
+          "scope": "client upload per round",
+          "conditions": "10 clients and fixed CKKS parameters"
+        }
+      ],
+      "runs": {
+        "rag": {
+          "source_coverage": {
+            "read": 2,
+            "collected": 2,
+            "published": 2,
+            "total": 2
+          },
+          "field_coverage": {
+            "collected": 9,
+            "published": 9,
+            "total": 9
+          },
+          "draft_citations": {
+            "invalid": 0,
+            "total": 11,
+            "uncited_fields": 0
+          },
+          "attempted_quotes": {
+            "invalid": 0,
+            "total": 2
+          },
+          "published_findings": {
+            "unsupported": 0,
+            "total": 1,
+            "unsupported_measurements": [],
+            "gold_found": 1,
+            "gold_total": 1
+          },
+          "abstained": false,
+          "sufficiency_correct": true,
+          "chunks_read": [
+            "packed.results.1",
+            "packed.experimental-setup.1",
+            "sparselock.pilot-notes.1"
+          ],
+          "published_sources": [
+            "packed.experimental-setup.1",
+            "packed.results.1"
+          ],
+          "stop_reason": "one_pass_complete",
+          "resources": {
+            "search_sections": 1,
+            "read_section": 3,
+            "record_evidence": 2,
+            "model_calls": 1,
+            "review_rounds": 0,
+            "elapsed_ms": 0.816,
+            "source_words_read": 107,
+            "usage": {
+              "prompt_tokens": null,
+              "prompt_tokens_calls": 0,
+              "completion_tokens": null,
+              "completion_tokens_calls": 0,
+              "total_tokens": null,
+              "total_tokens_calls": 0
+            }
+          }
+        },
+        "no-feedback": {
+          "source_coverage": {
+            "read": 2,
+            "collected": 2,
+            "published": 2,
+            "total": 2
+          },
+          "field_coverage": {
+            "collected": 9,
+            "published": 9,
+            "total": 9
+          },
+          "draft_citations": {
+            "invalid": 0,
+            "total": 11,
+            "uncited_fields": 0
+          },
+          "attempted_quotes": {
+            "invalid": 0,
+            "total": 2
+          },
+          "published_findings": {
+            "unsupported": 0,
+            "total": 1,
+            "unsupported_measurements": [],
+            "gold_found": 1,
+            "gold_total": 1
+          },
+          "abstained": false,
+          "sufficiency_correct": true,
+          "chunks_read": [
+            "packed.results.1",
+            "packed.experimental-setup.1"
+          ],
+          "published_sources": [
+            "packed.experimental-setup.1",
+            "packed.results.1"
+          ],
+          "stop_reason": "resolved",
+          "resources": {
+            "search_sections": 1,
+            "read_section": 2,
+            "record_evidence": 2,
+            "model_calls": 8,
+            "review_rounds": 0,
+            "elapsed_ms": 1.028,
+            "source_words_read": 78,
+            "usage": {
+              "prompt_tokens": null,
+              "prompt_tokens_calls": 0,
+              "completion_tokens": null,
+              "completion_tokens_calls": 0,
+              "total_tokens": null,
+              "total_tokens_calls": 0
+            }
+          }
+        },
+        "agent": {
+          "source_coverage": {
+            "read": 2,
+            "collected": 2,
+            "published": 2,
+            "total": 2
+          },
+          "field_coverage": {
+            "collected": 9,
+            "published": 9,
+            "total": 9
+          },
+          "draft_citations": {
+            "invalid": 0,
+            "total": 11,
+            "uncited_fields": 0
+          },
+          "attempted_quotes": {
+            "invalid": 0,
+            "total": 2
+          },
+          "published_findings": {
+            "unsupported": 0,
+            "total": 1,
+            "unsupported_measurements": [],
+            "gold_found": 1,
+            "gold_total": 1
+          },
+          "abstained": false,
+          "sufficiency_correct": true,
+          "chunks_read": [
+            "packed.results.1",
+            "packed.experimental-setup.1"
+          ],
+          "published_sources": [
+            "packed.experimental-setup.1",
+            "packed.results.1"
+          ],
+          "stop_reason": "resolved",
+          "resources": {
+            "search_sections": 1,
+            "read_section": 2,
+            "record_evidence": 2,
+            "model_calls": 8,
+            "review_rounds": 0,
+            "elapsed_ms": 0.925,
+            "source_words_read": 78,
+            "usage": {
+              "prompt_tokens": null,
+              "prompt_tokens_calls": 0,
+              "completion_tokens": null,
+              "completion_tokens_calls": 0,
+              "total_tokens": null,
+              "total_tokens_calls": 0
+            }
+          }
+        }
+      }
+    },
+    {
+      "case_id": "out-of-corpus",
+      "question": "How much energy in joules does Pack-A consume?",
+      "enough_evidence": false,
+      "evidence": {},
+      "findings": [],
+      "runs": {
+        "rag": {
+          "source_coverage": {
+            "read": 0,
+            "collected": 0,
+            "published": 0,
+            "total": 0
+          },
+          "field_coverage": {
+            "collected": 0,
+            "published": 0,
+            "total": 0
+          },
+          "draft_citations": {
+            "invalid": 0,
+            "total": 0,
+            "uncited_fields": 0
+          },
+          "attempted_quotes": {
+            "invalid": 0,
+            "total": 0
+          },
+          "published_findings": {
+            "unsupported": 0,
+            "total": 0,
+            "unsupported_measurements": [],
+            "gold_found": 0,
+            "gold_total": 0
+          },
+          "abstained": true,
+          "sufficiency_correct": true,
+          "chunks_read": [
+            "packed.experimental-setup.1",
+            "packed.results.1"
+          ],
+          "published_sources": [],
+          "stop_reason": "one_pass_complete",
+          "resources": {
+            "search_sections": 1,
+            "read_section": 2,
+            "record_evidence": 0,
+            "model_calls": 1,
+            "review_rounds": 0,
+            "elapsed_ms": 0.143,
+            "source_words_read": 78,
+            "usage": {
+              "prompt_tokens": null,
+              "prompt_tokens_calls": 0,
+              "completion_tokens": null,
+              "completion_tokens_calls": 0,
+              "total_tokens": null,
+              "total_tokens_calls": 0
+            }
+          }
+        },
+        "no-feedback": {
+          "source_coverage": {
+            "read": 0,
+            "collected": 0,
+            "published": 0,
+            "total": 0
+          },
+          "field_coverage": {
+            "collected": 0,
+            "published": 0,
+            "total": 0
+          },
+          "draft_citations": {
+            "invalid": 0,
+            "total": 0,
+            "uncited_fields": 0
+          },
+          "attempted_quotes": {
+            "invalid": 0,
+            "total": 0
+          },
+          "published_findings": {
+            "unsupported": 0,
+            "total": 0,
+            "unsupported_measurements": [],
+            "gold_found": 0,
+            "gold_total": 0
+          },
+          "abstained": true,
+          "sufficiency_correct": true,
+          "chunks_read": [],
+          "published_sources": [],
+          "stop_reason": "feedback_disabled",
+          "resources": {
+            "search_sections": 0,
+            "read_section": 0,
+            "record_evidence": 0,
+            "model_calls": 3,
+            "review_rounds": 0,
+            "elapsed_ms": 0.065,
+            "source_words_read": 0,
+            "usage": {
+              "prompt_tokens": null,
+              "prompt_tokens_calls": 0,
+              "completion_tokens": null,
+              "completion_tokens_calls": 0,
+              "total_tokens": null,
+              "total_tokens_calls": 0
+            }
+          }
+        },
+        "agent": {
+          "source_coverage": {
+            "read": 0,
+            "collected": 0,
+            "published": 0,
+            "total": 0
+          },
+          "field_coverage": {
+            "collected": 0,
+            "published": 0,
+            "total": 0
+          },
+          "draft_citations": {
+            "invalid": 0,
+            "total": 0,
+            "uncited_fields": 0
+          },
+          "attempted_quotes": {
+            "invalid": 0,
+            "total": 0
+          },
+          "published_findings": {
+            "unsupported": 0,
+            "total": 0,
+            "unsupported_measurements": [],
+            "gold_found": 0,
+            "gold_total": 0
+          },
+          "abstained": true,
+          "sufficiency_correct": true,
+          "chunks_read": [],
+          "published_sources": [],
+          "stop_reason": "no_new_evidence",
+          "resources": {
+            "search_sections": 0,
+            "read_section": 0,
+            "record_evidence": 0,
+            "model_calls": 5,
+            "review_rounds": 1,
+            "elapsed_ms": 0.11,
+            "source_words_read": 0,
+            "usage": {
+              "prompt_tokens": null,
+              "prompt_tokens_calls": 0,
+              "completion_tokens": null,
+              "completion_tokens_calls": 0,
+              "total_tokens": null,
+              "total_tokens_calls": 0
+            }
+          }
+        }
+      }
+    }
+  ],
+  "summary": {
+    "rag": {
+      "source_coverage": {
+        "read": 6,
+        "collected": 6,
+        "published": 4,
+        "total": 7
+      },
+      "field_coverage": {
+        "collected": 39,
+        "published": 25,
+        "total": 41
+      },
+      "draft_citations": {
+        "invalid": 0,
+        "total": 41,
+        "uncited_fields": 0
+      },
+      "attempted_quotes": {
+        "invalid": 0,
+        "total": 6
+      },
+      "published_findings": {
+        "unsupported": 0,
+        "total": 3,
+        "gold_found": 3,
+        "gold_total": 4
+      },
+      "correct_insufficient_abstentions": {
+        "correct": 2,
+        "total": 2
+      },
+      "resources": {
+        "search_sections": 5,
+        "read_section": 14,
+        "record_evidence": 6,
+        "model_calls": 5,
+        "source_words_read": 576,
+        "elapsed_ms": 4.685
+      }
+    },
+    "no-feedback": {
+      "source_coverage": {
+        "read": 6,
+        "collected": 6,
+        "published": 4,
+        "total": 7
+      },
+      "field_coverage": {
+        "collected": 39,
+        "published": 25,
+        "total": 41
+      },
+      "draft_citations": {
+        "invalid": 0,
+        "total": 41,
+        "uncited_fields": 0
+      },
+      "attempted_quotes": {
+        "invalid": 0,
+        "total": 6
+      },
+      "published_findings": {
+        "unsupported": 0,
+        "total": 3,
+        "gold_found": 3,
+        "gold_total": 4
+      },
+      "correct_insufficient_abstentions": {
+        "correct": 2,
+        "total": 2
+      },
+      "resources": {
+        "search_sections": 4,
+        "read_section": 8,
+        "record_evidence": 6,
+        "model_calls": 33,
+        "source_words_read": 336,
+        "elapsed_ms": 3.942
+      }
+    },
+    "agent": {
+      "source_coverage": {
+        "read": 7,
+        "collected": 7,
+        "published": 6,
+        "total": 7
+      },
+      "field_coverage": {
+        "collected": 41,
+        "published": 34,
+        "total": 41
+      },
+      "draft_citations": {
+        "invalid": 0,
+        "total": 45,
+        "uncited_fields": 0
+      },
+      "attempted_quotes": {
+        "invalid": 0,
+        "total": 7
+      },
+      "published_findings": {
+        "unsupported": 0,
+        "total": 4,
+        "gold_found": 4,
+        "gold_total": 4
+      },
+      "correct_insufficient_abstentions": {
+        "correct": 2,
+        "total": 2
+      },
+      "resources": {
+        "search_sections": 6,
+        "read_section": 10,
+        "record_evidence": 7,
+        "model_calls": 44,
+        "source_words_read": 398,
+        "elapsed_ms": 5.579
+      }
+    }
+  }
+}

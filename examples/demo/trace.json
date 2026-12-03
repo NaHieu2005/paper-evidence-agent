@@ -1,0 +1,443 @@
+{
+  "corpus_kind": "synthetic",
+  "mode": "agent",
+  "provider": "offline",
+  "model": null,
+  "question": "Which methods reduce encrypted update size in federated learning, and can we directly compare the communication overhead and round latency results?",
+  "limits": {
+    "searches": 8,
+    "reads": 3,
+    "records": 24,
+    "reviews": 2,
+    "model_calls": 40
+  },
+  "counts": {
+    "search_sections": 2,
+    "read_section": 3,
+    "record_evidence": 3,
+    "model_calls": 13,
+    "review_rounds": 1,
+    "elapsed_ms": 3.925,
+    "source_words_read": 126,
+    "usage": {
+      "prompt_tokens": null,
+      "prompt_tokens_calls": 0,
+      "completion_tokens": null,
+      "completion_tokens_calls": 0,
+      "total_tokens": null,
+      "total_tokens_calls": 0
+    }
+  },
+  "stop_reason": "resolved",
+  "events": [
+    {
+      "sequence": 1,
+      "role": "planner",
+      "action": "enter",
+      "round": 0,
+      "status": "ok",
+      "source_ids": [],
+      "evidence_ids": [],
+      "missing_fields": []
+    },
+    {
+      "sequence": 2,
+      "role": "planner",
+      "action": "provider_call",
+      "round": 0,
+      "status": "ok",
+      "source_ids": [],
+      "evidence_ids": [],
+      "missing_fields": []
+    },
+    {
+      "sequence": 3,
+      "role": "researcher",
+      "action": "enter",
+      "round": 0,
+      "status": "ok",
+      "source_ids": [],
+      "evidence_ids": [],
+      "missing_fields": []
+    },
+    {
+      "sequence": 4,
+      "role": "researcher",
+      "action": "provider_call",
+      "round": 0,
+      "status": "ok",
+      "source_ids": [],
+      "evidence_ids": [],
+      "missing_fields": []
+    },
+    {
+      "sequence": 5,
+      "role": "researcher",
+      "action": "search_sections",
+      "round": 0,
+      "status": "ok",
+      "query": "FastSum Packed Updates communication round latency",
+      "source_ids": [
+        "fastsum.timing.1",
+        "packed.results.1"
+      ],
+      "evidence_ids": [],
+      "missing_fields": []
+    },
+    {
+      "sequence": 6,
+      "role": "researcher",
+      "action": "provider_call",
+      "round": 0,
+      "status": "ok",
+      "source_ids": [],
+      "evidence_ids": [],
+      "missing_fields": []
+    },
+    {
+      "sequence": 7,
+      "role": "researcher",
+      "action": "read_section",
+      "round": 0,
+      "status": "ok",
+      "source_ids": [
+        "fastsum.timing.1"
+      ],
+      "evidence_ids": [],
+      "missing_fields": []
+    },
+    {
+      "sequence": 8,
+      "role": "researcher",
+      "action": "provider_call",
+      "round": 0,
+      "status": "ok",
+      "source_ids": [],
+      "evidence_ids": [],
+      "missing_fields": []
+    },
+    {
+      "sequence": 9,
+      "role": "researcher",
+      "action": "record_evidence",
+      "round": 0,
+      "status": "ok",
+      "source_ids": [
+        "fastsum.timing.1"
+      ],
+      "evidence_ids": [
+        "E1"
+      ],
+      "missing_fields": []
+    },
+    {
+      "sequence": 10,
+      "role": "researcher",
+      "action": "provider_call",
+      "round": 0,
+      "status": "ok",
+      "source_ids": [],
+      "evidence_ids": [],
+      "missing_fields": []
+    },
+    {
+      "sequence": 11,
+      "role": "researcher",
+      "action": "read_section",
+      "round": 0,
+      "status": "ok",
+      "source_ids": [
+        "packed.results.1"
+      ],
+      "evidence_ids": [],
+      "missing_fields": []
+    },
+    {
+      "sequence": 12,
+      "role": "researcher",
+      "action": "provider_call",
+      "round": 0,
+      "status": "ok",
+      "source_ids": [],
+      "evidence_ids": [],
+      "missing_fields": []
+    },
+    {
+      "sequence": 13,
+      "role": "researcher",
+      "action": "record_evidence",
+      "round": 0,
+      "status": "ok",
+      "source_ids": [
+        "packed.results.1"
+      ],
+      "evidence_ids": [
+        "E2"
+      ],
+      "missing_fields": []
+    },
+    {
+      "sequence": 14,
+      "role": "researcher",
+      "action": "provider_call",
+      "round": 0,
+      "status": "ok",
+      "source_ids": [],
+      "evidence_ids": [],
+      "missing_fields": []
+    },
+    {
+      "sequence": 15,
+      "role": "researcher",
+      "action": "finish",
+      "round": 0,
+      "status": "ok",
+      "reason_code": "research_finished",
+      "source_ids": [],
+      "evidence_ids": [],
+      "missing_fields": []
+    },
+    {
+      "sequence": 16,
+      "role": "writer",
+      "action": "enter",
+      "round": 0,
+      "status": "ok",
+      "source_ids": [],
+      "evidence_ids": [],
+      "missing_fields": []
+    },
+    {
+      "sequence": 17,
+      "role": "writer",
+      "action": "provider_call",
+      "round": 0,
+      "status": "ok",
+      "source_ids": [],
+      "evidence_ids": [],
+      "missing_fields": []
+    },
+    {
+      "sequence": 18,
+      "role": "verifier",
+      "action": "enter",
+      "round": 0,
+      "status": "ok",
+      "source_ids": [],
+      "evidence_ids": [],
+      "missing_fields": []
+    },
+    {
+      "sequence": 19,
+      "role": "verifier",
+      "action": "check_claim",
+      "round": 0,
+      "status": "ok",
+      "reason_code": "supported",
+      "source_ids": [],
+      "evidence_ids": [
+        "E1"
+      ],
+      "missing_fields": []
+    },
+    {
+      "sequence": 20,
+      "role": "verifier",
+      "action": "check_claim",
+      "round": 0,
+      "status": "denied",
+      "reason_code": "missing_fields",
+      "source_ids": [
+        "packed.results.1"
+      ],
+      "evidence_ids": [
+        "E2"
+      ],
+      "missing_fields": [
+        "baseline"
+      ]
+    },
+    {
+      "sequence": 21,
+      "role": "workflow",
+      "action": "route_to_researcher",
+      "round": 1,
+      "status": "ok",
+      "reason_code": "evidence_requested",
+      "source_ids": [],
+      "evidence_ids": [],
+      "missing_fields": [
+        "baseline"
+      ]
+    },
+    {
+      "sequence": 22,
+      "role": "researcher",
+      "action": "enter",
+      "round": 1,
+      "status": "ok",
+      "source_ids": [],
+      "evidence_ids": [],
+      "missing_fields": []
+    },
+    {
+      "sequence": 23,
+      "role": "researcher",
+      "action": "provider_call",
+      "round": 1,
+      "status": "ok",
+      "source_ids": [],
+      "evidence_ids": [],
+      "missing_fields": []
+    },
+    {
+      "sequence": 24,
+      "role": "researcher",
+      "action": "search_sections",
+      "round": 1,
+      "status": "ok",
+      "query": "Packed Updates baseline experimental setup",
+      "source_ids": [
+        "packed.experimental-setup.1",
+        "packed.results.1"
+      ],
+      "evidence_ids": [],
+      "missing_fields": []
+    },
+    {
+      "sequence": 25,
+      "role": "researcher",
+      "action": "provider_call",
+      "round": 1,
+      "status": "ok",
+      "source_ids": [],
+      "evidence_ids": [],
+      "missing_fields": []
+    },
+    {
+      "sequence": 26,
+      "role": "researcher",
+      "action": "read_section",
+      "round": 1,
+      "status": "ok",
+      "source_ids": [
+        "packed.experimental-setup.1"
+      ],
+      "evidence_ids": [],
+      "missing_fields": []
+    },
+    {
+      "sequence": 27,
+      "role": "researcher",
+      "action": "provider_call",
+      "round": 1,
+      "status": "ok",
+      "source_ids": [],
+      "evidence_ids": [],
+      "missing_fields": []
+    },
+    {
+      "sequence": 28,
+      "role": "researcher",
+      "action": "record_evidence",
+      "round": 1,
+      "status": "ok",
+      "source_ids": [
+        "packed.experimental-setup.1"
+      ],
+      "evidence_ids": [
+        "E3"
+      ],
+      "missing_fields": []
+    },
+    {
+      "sequence": 29,
+      "role": "researcher",
+      "action": "provider_call",
+      "round": 1,
+      "status": "ok",
+      "source_ids": [],
+      "evidence_ids": [],
+      "missing_fields": []
+    },
+    {
+      "sequence": 30,
+      "role": "researcher",
+      "action": "finish",
+      "round": 1,
+      "status": "ok",
+      "reason_code": "research_finished",
+      "source_ids": [],
+      "evidence_ids": [],
+      "missing_fields": []
+    },
+    {
+      "sequence": 31,
+      "role": "writer",
+      "action": "enter",
+      "round": 1,
+      "status": "ok",
+      "source_ids": [],
+      "evidence_ids": [],
+      "missing_fields": []
+    },
+    {
+      "sequence": 32,
+      "role": "writer",
+      "action": "provider_call",
+      "round": 1,
+      "status": "ok",
+      "source_ids": [],
+      "evidence_ids": [],
+      "missing_fields": []
+    },
+    {
+      "sequence": 33,
+      "role": "verifier",
+      "action": "enter",
+      "round": 1,
+      "status": "ok",
+      "source_ids": [],
+      "evidence_ids": [],
+      "missing_fields": []
+    },
+    {
+      "sequence": 34,
+      "role": "verifier",
+      "action": "check_claim",
+      "round": 1,
+      "status": "ok",
+      "reason_code": "supported",
+      "source_ids": [],
+      "evidence_ids": [
+        "E1"
+      ],
+      "missing_fields": []
+    },
+    {
+      "sequence": 35,
+      "role": "verifier",
+      "action": "check_claim",
+      "round": 1,
+      "status": "ok",
+      "reason_code": "supported",
+      "source_ids": [],
+      "evidence_ids": [
+        "E2",
+        "E3"
+      ],
+      "missing_fields": []
+    },
+    {
+      "sequence": 36,
+      "role": "workflow",
+      "action": "stop",
+      "round": 1,
+      "status": "ok",
+      "reason_code": "resolved",
+      "source_ids": [],
+      "evidence_ids": [],
+      "missing_fields": []
+    }
+  ]
+}

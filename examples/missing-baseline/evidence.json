@@ -1,0 +1,53 @@
+{
+  "corpus_kind": "synthetic",
+  "mode": "agent",
+  "provider": "offline",
+  "model": null,
+  "question": "What baseline did SparseLock use for its encrypted upload size reduction?",
+  "records": [
+    {
+      "evidence_id": "E1",
+      "source": {
+        "document_id": "sparselock",
+        "title": "SparseLock exploratory study (synthetic)",
+        "section": "Exploratory result",
+        "chunk_id": "sparselock.exploratory-result.1",
+        "url": null,
+        "doi": null,
+        "page": null
+      },
+      "quote": "- Method: SparseLock\n- Experiment: Sparse-A\n- Metric: encrypted upload size\n- Unit: bytes\n- Value: 25%\n- Direction: reduction\n- Scope: client upload per round",
+      "measurement": {
+        "method": "SparseLock",
+        "experiment": "Sparse-A",
+        "baseline": null,
+        "metric": "encrypted upload size",
+        "unit": "bytes",
+        "value": "25%",
+        "direction": "reduction",
+        "scope": "client upload per round",
+        "conditions": null
+      }
+    }
+  ],
+  "findings": [],
+  "open_questions": [
+    {
+      "task_id": "Q1",
+      "claim_id": "C1",
+      "status": "needs_evidence",
+      "code": "missing_fields",
+      "missing_fields": [
+        "baseline"
+      ],
+      "reason": "SparseLock is missing required evidence for baseline.",
+      "evidence_ids": [
+        "E1"
+      ],
+      "source_ids": [
+        "sparselock.exploratory-result.1"
+      ],
+      "search_hint": "SparseLock baseline experimental setup"
+    }
+  ]
+}
